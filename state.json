@@ -3,10 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-d9d04484c30e.jpg",
-          "at": "2026-11-08T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-790465886a19.jpg",
           "at": "2026-11-09T09:00:00+03:00"
         },
@@ -673,37 +669,20 @@
         {
           "asset": "nezihsport-642bed5cfad3.jpg",
           "at": "2026-11-29T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-b99676f06d1c.jpg",
+          "at": "2026-11-29T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-a4ecbd6bfae2.jpg",
-          "key": "3f21ef5f56c3ef19",
-          "text": "Fenerbahçe, Erzurumspor'u ikinci yarıda çözdü: Mason Greenwood'un gecesi\n\nTrendyol Süper Lig'in 13. haftasında Fenerbahçe, sahasında Erzurumspor FK'yi 3-0'lık skorla mağlup etti. Mason Greenwood, karşılaşmada 1 gol - 2…\n\nKaynak: NTV\n\n#Fenerbahçe #SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-5b09097efad4.jpg",
-          "key": "75007e17de6ba45c",
-          "text": "Oosterwolde müjdeyi verdi: Hangi maçta sahalara döneceğini açıkladı\n\nUzun süredir sakatlığı nedeniyle formasından uzak kalan Fenerbahçe'nin savunma oyuncusu Jayden Oosterwolde, sahalara döneceği maçı açıkladı.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-f069a3ca668f.jpg",
-          "key": "47d6599efe9a7349",
-          "text": "Kadıköy'de Kerem Aktürkoğlu'na yoğun tepki\n\nFenerbahçe'de Kerem Aktürkoğlu, Erzurumspor FK maçının 63. dakikasında oyundan çıkarken sarı-lacivertli taraftarların tepkisiyle karşılaştı.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-5edd9f70a12b.jpg",
-          "key": "08387351d8fcfc39",
-          "text": "Emre Belözoğlu, takımın üzerindeki baskıyı anlattı: Futbolculara destek verdi\n\nFenerbahçe Teknik Direktörü Emre Belözoğlu, Erzurumspor maçının ardından yaptığı açıklamada galibiyetten dolayı mutlu olduğunu belirtirken takımın…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+          "asset": "nezihsport-709d97b8fa31.jpg",
+          "key": "d62c0910c9d7342b",
+          "text": "Ve sağlık heyetinden Osimhen kararı çıktı: Beşiktaş derbisinde oynayacak mı?\n\nGalatasaray'da Beşiktaş derbisi öncesi gözlerin çevrildiği Victor Osimhen'de sağlık heyetinin kararı belli oldu. Nijeryalı futbolcunun kritik…\n\nKaynak: NTV\n\n#Galatasaray #Beşiktaş\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-b99676f06d1c.jpg",
-          "due_at": "2026-11-29T23:00:00+03:00",
-          "key": "ce7f11b5906af3de",
-          "post_id": "6b0b85506deb644351f6ecda"
-        },
         {
           "asset": "nezihsport-0f9a54b1c7c1.jpg",
           "due_at": "2026-11-30T09:00:00+03:00",
@@ -727,6 +706,30 @@
           "due_at": "2026-11-30T15:00:00+03:00",
           "key": "1746f3f0461668db",
           "post_id": "6b0c8380fdca5b4894faa49f"
+        },
+        {
+          "asset": "nezihsport-a4ecbd6bfae2.jpg",
+          "due_at": "2026-11-30T17:00:00+03:00",
+          "key": "3f21ef5f56c3ef19",
+          "post_id": "6b0cded9fdca5b4894264300"
+        },
+        {
+          "asset": "nezihsport-5b09097efad4.jpg",
+          "due_at": "2026-11-30T19:00:00+03:00",
+          "key": "75007e17de6ba45c",
+          "post_id": "6b0cdedaccd8867028512d04"
+        },
+        {
+          "asset": "nezihsport-f069a3ca668f.jpg",
+          "due_at": "2026-11-30T21:00:00+03:00",
+          "key": "47d6599efe9a7349",
+          "post_id": "6b0cdeda3e3c7401220b3c6f"
+        },
+        {
+          "asset": "nezihsport-5edd9f70a12b.jpg",
+          "due_at": "2026-11-30T23:00:00+03:00",
+          "key": "08387351d8fcfc39",
+          "post_id": "6b0cdedb29c771e720fd0f80"
         }
       ],
       "seen": [
@@ -1430,7 +1433,8 @@
         "e975d3d2ee72138e",
         "94305b86f0e0c390",
         "7d89735bf40c5159",
-        "641156466ced9a27"
+        "641156466ced9a27",
+        "ce7f11b5906af3de"
       ]
     }
   }
