@@ -3,22 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-790465886a19.jpg",
-          "at": "2026-11-09T09:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-b6046c1023c4.jpg",
-          "at": "2026-11-09T11:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-1769373a82af.jpg",
-          "at": "2026-11-09T13:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-8fa1c09f61f0.jpg",
-          "at": "2026-11-09T15:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-52633ad2eb01.jpg",
           "at": "2026-11-09T17:00:00+03:00"
         },
@@ -673,40 +657,47 @@
         {
           "asset": "nezihsport-b99676f06d1c.jpg",
           "at": "2026-11-29T23:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-0f9a54b1c7c1.jpg",
+          "at": "2026-11-30T09:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-d17279d55779.jpg",
+          "at": "2026-11-30T11:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-0650b9ba60a3.jpg",
+          "at": "2026-11-30T13:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-aad7e6f8e79e.jpg",
+          "at": "2026-11-30T15:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-709d97b8fa31.jpg",
-          "key": "d62c0910c9d7342b",
-          "text": "Ve sağlık heyetinden Osimhen kararı çıktı: Beşiktaş derbisinde oynayacak mı?\n\nGalatasaray'da Beşiktaş derbisi öncesi gözlerin çevrildiği Victor Osimhen'de sağlık heyetinin kararı belli oldu. Nijeryalı futbolcunun kritik…\n\nKaynak: NTV\n\n#Galatasaray #Beşiktaş\n\n-Nezih Spor"
+          "asset": "nezihsport-f2a4053f07b5.jpg",
+          "key": "ed5cc061f0ea84bc",
+          "text": "CANLI | Süper Lig yayın hakları ihalesi\n\nSüper Lig ve 1. Lig maçlarının yayın haklarının devrine ilişkin ihale, Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri'nde gerçekleştiriliyor.\n\nKaynak: NTV\n\n#MilliTakım #SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-e620b934361c.jpg",
+          "key": "f213bd0479c1c9f8",
+          "text": "Beşiktaş'ta derbi öncesi Agbadou bilmecesi son buldu\n\nBeşiktaş'ta sakatlığı nedeniyle Hapoel Beer-Sheva maçında kadroya alınmayan Emmanuel Agbadou'nun durumu merak konusuydu. Peki Agbadou, Beşiktaş-Galatasaray derbisinde…\n\nKaynak: NTV\n\n#Galatasaray #Beşiktaş\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-595a12eca9e1.jpg",
+          "key": "0a733ad88c82fea3",
+          "text": "Ve Jankat Yılmaz Galatasaray'dan ayrılıyor! Yeni takımı büyük ses getirecek\n\nGalatasaray'la henüz yeni sözleşme yapmayan Jankat Yılmaz, sarı-kırmızılılara veda etmeye hazırlanıyor. Jankat Yılmaz'ın imza atması beklenen…\n\nKaynak: NTV\n\n#Galatasaray #Transfer\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-7853ce3e6b9c.jpg",
+          "key": "7a9122a32d3282bc",
+          "text": "Aziz Yıldırım, Ligue 1'in yükselen yıldızının peşinde! 2 yılda değerini tam 200 katına çıkardı\n\nFenerbahçe'de Başkan Aziz Yıldırım ve yönetimi, ara transfer dönemi için girişimlere başladı. Orta saya takviyesi planlayan…\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-0f9a54b1c7c1.jpg",
-          "due_at": "2026-11-30T09:00:00+03:00",
-          "key": "603ac1db4a9575bf",
-          "post_id": "6b0c0d16b0c89c1e6023e60d"
-        },
-        {
-          "asset": "nezihsport-d17279d55779.jpg",
-          "due_at": "2026-11-30T11:00:00+03:00",
-          "key": "bdd214d9a4b9525d",
-          "post_id": "6b0c837fccd8867028256f5d"
-        },
-        {
-          "asset": "nezihsport-0650b9ba60a3.jpg",
-          "due_at": "2026-11-30T13:00:00+03:00",
-          "key": "d0cb3235e5c3a988",
-          "post_id": "6b0c837f3e3c740122dfc2d2"
-        },
-        {
-          "asset": "nezihsport-aad7e6f8e79e.jpg",
-          "due_at": "2026-11-30T15:00:00+03:00",
-          "key": "1746f3f0461668db",
-          "post_id": "6b0c8380fdca5b4894faa49f"
-        },
         {
           "asset": "nezihsport-a4ecbd6bfae2.jpg",
           "due_at": "2026-11-30T17:00:00+03:00",
@@ -730,6 +721,12 @@
           "due_at": "2026-11-30T23:00:00+03:00",
           "key": "08387351d8fcfc39",
           "post_id": "6b0cdedb29c771e720fd0f80"
+        },
+        {
+          "asset": "nezihsport-709d97b8fa31.jpg",
+          "due_at": "2026-12-01T09:00:00+03:00",
+          "key": "d62c0910c9d7342b",
+          "post_id": "6b0d72bb4c6b24fbb028a205"
         }
       ],
       "seen": [
@@ -1434,7 +1431,11 @@
         "94305b86f0e0c390",
         "7d89735bf40c5159",
         "641156466ced9a27",
-        "ce7f11b5906af3de"
+        "ce7f11b5906af3de",
+        "603ac1db4a9575bf",
+        "bdd214d9a4b9525d",
+        "d0cb3235e5c3a988",
+        "1746f3f0461668db"
       ]
     }
   }
