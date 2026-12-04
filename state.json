@@ -3,18 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-3a6b1543b0e6.jpg",
-          "at": "2026-11-13T19:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-9bf4fad669d5.jpg",
-          "at": "2026-11-13T21:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-a850769aa0a4.jpg",
-          "at": "2026-11-13T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-e831300e6f4a.jpg",
           "at": "2026-11-14T09:00:00+03:00"
         },
@@ -629,49 +617,38 @@
         {
           "asset": "nezihsport-2a5296b1051c.jpg",
           "at": "2026-12-04T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-e222214cd4f4.jpg",
+          "at": "2026-12-04T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-7ba25e528242.jpg",
+          "at": "2026-12-04T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-9fe426b6a3d0.jpg",
+          "at": "2026-12-04T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-43fb1b6e1773.jpg",
-          "key": "eef897ef0272191f",
-          "text": "Galatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un Türkiye Kupası'ndaki rakipleri belli oldu\n\nGalatasaray, Fenerbahçe, Beşiktaş ve Trabzonspor'un da yer aldığı Ziraat Türkiye Kupası 5. turunda kuralar çekildi.\n\nKaynak: NTV\n\n#Galatasaray #Fenerbahçe\n\n-Nezih Spor"
+          "asset": "nezihsport-ab9b0890e1e2.jpg",
+          "key": "92393a0102aa4a4b",
+          "text": "Haftanın açılışı nefes kesti: 5 gollü maçta kazanan Galatasaray\n\nTrendyol Süper Lig'in 14. hafta açılış maçında Galatasaray, sahasında Çaykur Rizespor'u 3-2'lik skorla mağlup etti ve liderliğini sürdürdü.\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-30819b379bd8.jpg",
-          "key": "dfb687ff8cca4822",
-          "text": "Artık her şey açığa çıktı! Beşiktaş'ın Olaitan kararı belli oldu\n\nBeşiktaş'ta bu sezonki başarılı performansıyla dikkat çeken Junior Olaitan'a Avrupa kulüplerinin ilgisi giderek artıyor. Yönetimin ise Olaitan'ın transferi…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
+          "asset": "nezihsport-f273ddd02393.jpg",
+          "key": "cf52515a0a44f810",
+          "text": "Okan Buruk maç sonu soyunma odasında konuştu! Galibiyet sonrası oyunculara net uyarı\n\nGalatasaray Teknik Direktörü Okan Buruk, Rizespor galibiyetinin ardından yaptığı açıklamada \"Oyuncularımla maç sonu konuştum. Kazandık, lideriz ama…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-079564b18455.jpg",
-          "key": "edd50fa9d0b83607",
-          "text": "Sonunda Virgil van Dijk'tan Trabzonspor'a yanıt geldi! Bütün şehir bu haberi bekliyordu\n\nTrabzonspor'un ocak ayında kadrosuna katmak istediği Virgil van Dijk'ın temsilcileriyle ilk resmi teması kurduğu öne sürüldü. Hollandalı…\n\nKaynak: NTV\n\n#Trabzonspor\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-202119864740.jpg",
-          "key": "3c25f63680027bca",
-          "text": "Ve Amedspor'dan Gift Orban açıklaması geldi! Çok net ifadeyle duyurdular\n\nSON DAKİKA HABERİ: Amedspor basında çıkan Gift Orban - Fenerbahçe iddialarını yalanladı. Diyarbakır temsilcisi yaptığı duyuruda isim vermedi.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+          "asset": "nezihsport-9a524d029f4e.jpg",
+          "key": "34ed64abe9ee5899",
+          "text": "Galatasaray'ın penaltısı doğru mu, Rizespor'un beklentisi haklı mı? Trio tek tek yorumladı\n\nTrio ekibi, Galatasaray'ın Çayku Rizespor'u 3-2 yendiği maçı değerlendirdi ve maçtaki iki penaltı pozisyonunu yorumladı.\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-e222214cd4f4.jpg",
-          "due_at": "2026-12-04T19:00:00+03:00",
-          "key": "bd9fbf49f97faa9c",
-          "post_id": "6b12cc579968a0dd869f87ef"
-        },
-        {
-          "asset": "nezihsport-7ba25e528242.jpg",
-          "due_at": "2026-12-04T21:00:00+03:00",
-          "key": "4e743003c6dbba83",
-          "post_id": "6b12cc5789e9db001888594d"
-        },
-        {
-          "asset": "nezihsport-9fe426b6a3d0.jpg",
-          "due_at": "2026-12-04T23:00:00+03:00",
-          "key": "b336cd1114011a2d",
-          "post_id": "6b12cc58b8335b08b40ad0a5"
-        },
         {
           "asset": "nezihsport-27f3c681672b.jpg",
           "due_at": "2026-12-05T09:00:00+03:00",
@@ -683,6 +660,30 @@
           "due_at": "2026-12-05T11:00:00+03:00",
           "key": "1d828d173ab8cfdb",
           "post_id": "6b12cc5989e9db00188859d8"
+        },
+        {
+          "asset": "nezihsport-43fb1b6e1773.jpg",
+          "due_at": "2026-12-05T13:00:00+03:00",
+          "key": "eef897ef0272191f",
+          "post_id": "6b133c62440ea31429385244"
+        },
+        {
+          "asset": "nezihsport-30819b379bd8.jpg",
+          "due_at": "2026-12-05T15:00:00+03:00",
+          "key": "dfb687ff8cca4822",
+          "post_id": "6b133c63a9e9f3efc0d95021"
+        },
+        {
+          "asset": "nezihsport-079564b18455.jpg",
+          "due_at": "2026-12-05T17:00:00+03:00",
+          "key": "edd50fa9d0b83607",
+          "post_id": "6b133c637dfe7571aa0426d8"
+        },
+        {
+          "asset": "nezihsport-202119864740.jpg",
+          "due_at": "2026-12-05T19:00:00+03:00",
+          "key": "3c25f63680027bca",
+          "post_id": "6b133c647dfe7571aa0426ff"
         }
       ],
       "seen": [
@@ -1413,7 +1414,10 @@
         "5d4e1f61d49a6bfd",
         "74f1ebaf3622fbca",
         "c90f5b57b3d0dc7f",
-        "ec1e7ab33045b17b"
+        "ec1e7ab33045b17b",
+        "bd9fbf49f97faa9c",
+        "4e743003c6dbba83",
+        "b336cd1114011a2d"
       ]
     }
   }
