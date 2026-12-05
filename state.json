@@ -3,14 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-9d43928c88da.jpg",
-          "at": "2026-11-14T21:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-31c2cd34b735.jpg",
-          "at": "2026-11-14T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-611e2ed746de.jpg",
           "at": "2026-11-15T09:00:00+03:00"
         },
@@ -629,48 +621,29 @@
         {
           "asset": "nezihsport-202119864740.jpg",
           "at": "2026-12-05T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-ab9b0890e1e2.jpg",
+          "at": "2026-12-05T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-f273ddd02393.jpg",
+          "at": "2026-12-05T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-8949da0f8184.jpg",
-          "key": "c44254817cdedcfc",
-          "text": "Başakşehir - Fenerbahçe (Canlı anlatım)\n\nTrendyol Süper Lig'in 13. haftasında Fenerbahçe, Başakşehir'e konuk oluyor. Maça dair detayları ntvspor.net'te bulabilirsiniz.\n\nKaynak: NTV\n\n#Fenerbahçe #Başakşehir\n\n-Nezih Spor"
+          "asset": "nezihsport-b31c58d85303.jpg",
+          "key": "1d0a366e979617dc",
+          "text": "Fenerbahçe, Başakşehir'e takıldı\n\nTrendyol Süper Lig'in 13. haftasında Fenerbahçe, Başakşehir'le 2-2 berabere kaldı.\n\nKaynak: NTV\n\n#Fenerbahçe #Başakşehir\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-9dba42df2073.jpg",
-          "key": "1075a25160f48b3f",
-          "text": "Manchester United'da olay! Taraftarlar tesisleri basıp takım otobüsünün önünü kesti\n\nManchester United'da sular durulmuyor. Alınan kötü sonuçların da etkisiyle bir grup taraftar, kulübün Carrington antrenman sahasında toplanarak takım…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-b236eebcaf4c.jpg",
-          "key": "84b0b33c2ce42e24",
-          "text": "Erzincanspor'dan Fenerbahçe'ye dikkat çeken çağrı\n\nTürkiye Kupası 5. eleme turunda Fenerbahçe ile deplasmanda oynayacak Erzincanspor'da Başkan Alaattin Yavuz Güneş, karşılaşmanın Erzincan'da oynanması için sarı-lacivertli kulübe…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-f5be9c4ea898.jpg",
-          "key": "08972879ab8c7995",
-          "text": "Fenerbahçe'de ikinci Archie Brown vakası yükleniyor! Transferde önemli aşama kaydedildi\n\nFenerbahçe, Archie Brown'ın ardından Milan'a bir transfer çalımı daha atmaya hazırlanıyor. Sarı-lacivertliler, İtalyan devinin de…\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-e50e7621bccf.jpg",
-          "key": "d0832a973a4b3fbf",
-          "text": "Nihat Kahveci 2027'nin en bomba iddiasını şimdiden masaya bıraktı: \"Hayırlı olsun\"\n\nNihat Kahveci, Galatasaray'ın Çaykur Rizespor'u 3-2 mağlup ettiği maç sonrası çok konuşulacak bir iddia ortaya attı. Kahveci, \"Hayırlı olsun\" diyerek…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+          "asset": "nezihsport-9282e8125e12.jpg",
+          "key": "8732b9497f1ce5fe",
+          "text": "Manchester United olay maçı 3 golle kazandı\n\nPremier Lig'de Manchester United, Coventry City'yi 3-1 yendi. Kırmızı Şeytanlar ligde 11 maç sonra kazandı.\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-ab9b0890e1e2.jpg",
-          "due_at": "2026-12-05T21:00:00+03:00",
-          "key": "92393a0102aa4a4b",
-          "post_id": "6b13a9ceeaa13026b6445f6d"
-        },
-        {
-          "asset": "nezihsport-f273ddd02393.jpg",
-          "due_at": "2026-12-05T23:00:00+03:00",
-          "key": "cf52515a0a44f810",
-          "post_id": "6b13a9cf553e4aa09cf286b9"
-        },
         {
           "asset": "nezihsport-9a524d029f4e.jpg",
           "due_at": "2026-12-06T09:00:00+03:00",
@@ -682,6 +655,36 @@
           "due_at": "2026-12-06T11:00:00+03:00",
           "key": "96717e7da9c0b1d5",
           "post_id": "6b144da3917a597feb418fa2"
+        },
+        {
+          "asset": "nezihsport-8949da0f8184.jpg",
+          "due_at": "2026-12-06T13:00:00+03:00",
+          "key": "c44254817cdedcfc",
+          "post_id": "6b14a374917a597feb6d89b3"
+        },
+        {
+          "asset": "nezihsport-9dba42df2073.jpg",
+          "due_at": "2026-12-06T15:00:00+03:00",
+          "key": "1075a25160f48b3f",
+          "post_id": "6b14a375b4760ec00e2924ed"
+        },
+        {
+          "asset": "nezihsport-b236eebcaf4c.jpg",
+          "due_at": "2026-12-06T17:00:00+03:00",
+          "key": "84b0b33c2ce42e24",
+          "post_id": "6b14a3756f7991d6c5f45820"
+        },
+        {
+          "asset": "nezihsport-f5be9c4ea898.jpg",
+          "due_at": "2026-12-06T19:00:00+03:00",
+          "key": "08972879ab8c7995",
+          "post_id": "6b14a3766f7991d6c5f4585d"
+        },
+        {
+          "asset": "nezihsport-e50e7621bccf.jpg",
+          "due_at": "2026-12-06T21:00:00+03:00",
+          "key": "d0832a973a4b3fbf",
+          "post_id": "6b14a3766f7991d6c5f45893"
         }
       ],
       "seen": [
@@ -1421,7 +1424,9 @@
         "eef897ef0272191f",
         "dfb687ff8cca4822",
         "edd50fa9d0b83607",
-        "3c25f63680027bca"
+        "3c25f63680027bca",
+        "92393a0102aa4a4b",
+        "cf52515a0a44f810"
       ]
     }
   }
