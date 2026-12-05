@@ -3,26 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-9b9fa42f4825.jpg",
-          "at": "2026-11-14T11:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-9f62ea70f415.jpg",
-          "at": "2026-11-14T13:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-08552455fd05.jpg",
-          "at": "2026-11-14T15:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-9e9943a59e75.jpg",
-          "at": "2026-11-14T17:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-0318d320a25e.jpg",
-          "at": "2026-11-14T19:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-9d43928c88da.jpg",
           "at": "2026-11-14T21:00:00+03:00"
         },
@@ -629,46 +609,56 @@
         {
           "asset": "nezihsport-27f3c681672b.jpg",
           "at": "2026-12-05T09:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-9feb153b9094.jpg",
+          "at": "2026-12-05T11:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-43fb1b6e1773.jpg",
+          "at": "2026-12-05T13:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-30819b379bd8.jpg",
+          "at": "2026-12-05T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-079564b18455.jpg",
+          "at": "2026-12-05T17:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-202119864740.jpg",
+          "at": "2026-12-05T19:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-dfcd18b0b931.jpg",
-          "key": "96717e7da9c0b1d5",
-          "text": "Jorge Mendes devreye girdi, işi bitirecek! Fenerbahçe'de flaş ayrılık | Sporun manşetleri\n\nGünün spor manşetlerinde en yeni gelişmeler ve transfer haberleri sizlerle. 5 Aralık 2026 tarihli gazetelerin spor sayfalarına 1…\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
+          "asset": "nezihsport-8949da0f8184.jpg",
+          "key": "c44254817cdedcfc",
+          "text": "Başakşehir - Fenerbahçe (Canlı anlatım)\n\nTrendyol Süper Lig'in 13. haftasında Fenerbahçe, Başakşehir'e konuk oluyor. Maça dair detayları ntvspor.net'te bulabilirsiniz.\n\nKaynak: NTV\n\n#Fenerbahçe #Başakşehir\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-9dba42df2073.jpg",
+          "key": "1075a25160f48b3f",
+          "text": "Manchester United'da olay! Taraftarlar tesisleri basıp takım otobüsünün önünü kesti\n\nManchester United'da sular durulmuyor. Alınan kötü sonuçların da etkisiyle bir grup taraftar, kulübün Carrington antrenman sahasında toplanarak takım…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-b236eebcaf4c.jpg",
+          "key": "84b0b33c2ce42e24",
+          "text": "Erzincanspor'dan Fenerbahçe'ye dikkat çeken çağrı\n\nTürkiye Kupası 5. eleme turunda Fenerbahçe ile deplasmanda oynayacak Erzincanspor'da Başkan Alaattin Yavuz Güneş, karşılaşmanın Erzincan'da oynanması için sarı-lacivertli kulübe…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-f5be9c4ea898.jpg",
+          "key": "08972879ab8c7995",
+          "text": "Fenerbahçe'de ikinci Archie Brown vakası yükleniyor! Transferde önemli aşama kaydedildi\n\nFenerbahçe, Archie Brown'ın ardından Milan'a bir transfer çalımı daha atmaya hazırlanıyor. Sarı-lacivertliler, İtalyan devinin de…\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-e50e7621bccf.jpg",
+          "key": "d0832a973a4b3fbf",
+          "text": "Nihat Kahveci 2027'nin en bomba iddiasını şimdiden masaya bıraktı: \"Hayırlı olsun\"\n\nNihat Kahveci, Galatasaray'ın Çaykur Rizespor'u 3-2 mağlup ettiği maç sonrası çok konuşulacak bir iddia ortaya attı. Kahveci, \"Hayırlı olsun\" diyerek…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-9feb153b9094.jpg",
-          "due_at": "2026-12-05T11:00:00+03:00",
-          "key": "1d828d173ab8cfdb",
-          "post_id": "6b12cc5989e9db00188859d8"
-        },
-        {
-          "asset": "nezihsport-43fb1b6e1773.jpg",
-          "due_at": "2026-12-05T13:00:00+03:00",
-          "key": "eef897ef0272191f",
-          "post_id": "6b133c62440ea31429385244"
-        },
-        {
-          "asset": "nezihsport-30819b379bd8.jpg",
-          "due_at": "2026-12-05T15:00:00+03:00",
-          "key": "dfb687ff8cca4822",
-          "post_id": "6b133c63a9e9f3efc0d95021"
-        },
-        {
-          "asset": "nezihsport-079564b18455.jpg",
-          "due_at": "2026-12-05T17:00:00+03:00",
-          "key": "edd50fa9d0b83607",
-          "post_id": "6b133c637dfe7571aa0426d8"
-        },
-        {
-          "asset": "nezihsport-202119864740.jpg",
-          "due_at": "2026-12-05T19:00:00+03:00",
-          "key": "3c25f63680027bca",
-          "post_id": "6b133c647dfe7571aa0426ff"
-        },
         {
           "asset": "nezihsport-ab9b0890e1e2.jpg",
           "due_at": "2026-12-05T21:00:00+03:00",
@@ -686,6 +676,12 @@
           "due_at": "2026-12-06T09:00:00+03:00",
           "key": "34ed64abe9ee5899",
           "post_id": "6b13a9cfeaa13026b6445fc1"
+        },
+        {
+          "asset": "nezihsport-dfcd18b0b931.jpg",
+          "due_at": "2026-12-06T11:00:00+03:00",
+          "key": "96717e7da9c0b1d5",
+          "post_id": "6b144da3917a597feb418fa2"
         }
       ],
       "seen": [
@@ -1420,7 +1416,12 @@
         "bd9fbf49f97faa9c",
         "4e743003c6dbba83",
         "b336cd1114011a2d",
-        "93065be11a16ffde"
+        "93065be11a16ffde",
+        "1d828d173ab8cfdb",
+        "eef897ef0272191f",
+        "dfb687ff8cca4822",
+        "edd50fa9d0b83607",
+        "3c25f63680027bca"
       ]
     }
   }
