@@ -3,10 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-e831300e6f4a.jpg",
-          "at": "2026-11-14T09:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-9b9fa42f4825.jpg",
           "at": "2026-11-14T11:00:00+03:00"
         },
@@ -629,32 +625,20 @@
         {
           "asset": "nezihsport-9fe426b6a3d0.jpg",
           "at": "2026-12-04T23:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-27f3c681672b.jpg",
+          "at": "2026-12-05T09:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-ab9b0890e1e2.jpg",
-          "key": "92393a0102aa4a4b",
-          "text": "Haftanın açılışı nefes kesti: 5 gollü maçta kazanan Galatasaray\n\nTrendyol Süper Lig'in 14. hafta açılış maçında Galatasaray, sahasında Çaykur Rizespor'u 3-2'lik skorla mağlup etti ve liderliğini sürdürdü.\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-f273ddd02393.jpg",
-          "key": "cf52515a0a44f810",
-          "text": "Okan Buruk maç sonu soyunma odasında konuştu! Galibiyet sonrası oyunculara net uyarı\n\nGalatasaray Teknik Direktörü Okan Buruk, Rizespor galibiyetinin ardından yaptığı açıklamada \"Oyuncularımla maç sonu konuştum. Kazandık, lideriz ama…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-9a524d029f4e.jpg",
-          "key": "34ed64abe9ee5899",
-          "text": "Galatasaray'ın penaltısı doğru mu, Rizespor'un beklentisi haklı mı? Trio tek tek yorumladı\n\nTrio ekibi, Galatasaray'ın Çayku Rizespor'u 3-2 yendiği maçı değerlendirdi ve maçtaki iki penaltı pozisyonunu yorumladı.\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+          "asset": "nezihsport-dfcd18b0b931.jpg",
+          "key": "96717e7da9c0b1d5",
+          "text": "Jorge Mendes devreye girdi, işi bitirecek! Fenerbahçe'de flaş ayrılık | Sporun manşetleri\n\nGünün spor manşetlerinde en yeni gelişmeler ve transfer haberleri sizlerle. 5 Aralık 2026 tarihli gazetelerin spor sayfalarına 1…\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-27f3c681672b.jpg",
-          "due_at": "2026-12-05T09:00:00+03:00",
-          "key": "93065be11a16ffde",
-          "post_id": "6b12cc599968a0dd869f886e"
-        },
         {
           "asset": "nezihsport-9feb153b9094.jpg",
           "due_at": "2026-12-05T11:00:00+03:00",
@@ -684,6 +668,24 @@
           "due_at": "2026-12-05T19:00:00+03:00",
           "key": "3c25f63680027bca",
           "post_id": "6b133c647dfe7571aa0426ff"
+        },
+        {
+          "asset": "nezihsport-ab9b0890e1e2.jpg",
+          "due_at": "2026-12-05T21:00:00+03:00",
+          "key": "92393a0102aa4a4b",
+          "post_id": "6b13a9ceeaa13026b6445f6d"
+        },
+        {
+          "asset": "nezihsport-f273ddd02393.jpg",
+          "due_at": "2026-12-05T23:00:00+03:00",
+          "key": "cf52515a0a44f810",
+          "post_id": "6b13a9cf553e4aa09cf286b9"
+        },
+        {
+          "asset": "nezihsport-9a524d029f4e.jpg",
+          "due_at": "2026-12-06T09:00:00+03:00",
+          "key": "34ed64abe9ee5899",
+          "post_id": "6b13a9cfeaa13026b6445fc1"
         }
       ],
       "seen": [
@@ -1417,7 +1419,8 @@
         "ec1e7ab33045b17b",
         "bd9fbf49f97faa9c",
         "4e743003c6dbba83",
-        "b336cd1114011a2d"
+        "b336cd1114011a2d",
+        "93065be11a16ffde"
       ]
     }
   }
