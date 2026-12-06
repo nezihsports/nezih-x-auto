@@ -3,26 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-611e2ed746de.jpg",
-          "at": "2026-11-15T09:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-4ee7bd4dbedb.jpg",
-          "at": "2026-11-15T11:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-82a3fba831b8.jpg",
-          "at": "2026-11-15T13:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-34be5ab50420.jpg",
-          "at": "2026-11-15T15:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-9184fc56844c.jpg",
-          "at": "2026-11-15T17:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-a15382849bf0.jpg",
           "at": "2026-11-15T19:00:00+03:00"
         },
@@ -629,40 +609,56 @@
         {
           "asset": "nezihsport-f273ddd02393.jpg",
           "at": "2026-12-05T23:00:00+03:00"
-        }
-      ],
-      "rendered": [],
-      "scheduled": [
+        },
         {
           "asset": "nezihsport-9a524d029f4e.jpg",
-          "due_at": "2026-12-06T09:00:00+03:00",
-          "key": "34ed64abe9ee5899",
-          "post_id": "6b13a9cfeaa13026b6445fc1"
+          "at": "2026-12-06T09:00:00+03:00"
         },
         {
           "asset": "nezihsport-dfcd18b0b931.jpg",
-          "due_at": "2026-12-06T11:00:00+03:00",
-          "key": "96717e7da9c0b1d5",
-          "post_id": "6b144da3917a597feb418fa2"
+          "at": "2026-12-06T11:00:00+03:00"
         },
         {
           "asset": "nezihsport-8949da0f8184.jpg",
-          "due_at": "2026-12-06T13:00:00+03:00",
-          "key": "c44254817cdedcfc",
-          "post_id": "6b14a374917a597feb6d89b3"
+          "at": "2026-12-06T13:00:00+03:00"
         },
         {
           "asset": "nezihsport-9dba42df2073.jpg",
-          "due_at": "2026-12-06T15:00:00+03:00",
-          "key": "1075a25160f48b3f",
-          "post_id": "6b14a375b4760ec00e2924ed"
+          "at": "2026-12-06T15:00:00+03:00"
         },
         {
           "asset": "nezihsport-b236eebcaf4c.jpg",
-          "due_at": "2026-12-06T17:00:00+03:00",
-          "key": "84b0b33c2ce42e24",
-          "post_id": "6b14a3756f7991d6c5f45820"
+          "at": "2026-12-06T17:00:00+03:00"
+        }
+      ],
+      "rendered": [
+        {
+          "asset": "nezihsport-bec6bcdf95c4.jpg",
+          "key": "70b93b961415ce77",
+          "text": "Beşiktaş'tan 6-2'lik galibiyet: Akşama Miretti'nin yaptıkları damga vurdu\n\nBeşiktaş ile Samsunspor, Trendyol Süper Lig'in 14. haftasında karşı karşıya geldi. Miretti sonradan girdiği mücadeleye 17 dakikada hat-trickle damga…\n\nKaynak: NTV\n\n#Beşiktaş #Samsunspor\n\n-Nezih Spor"
         },
+        {
+          "asset": "nezihsport-67726e2c4c83.jpg",
+          "key": "8ee88b4583df89a2",
+          "text": "Ertuğrul Doğan \"Müjdeyi vereyim\" diyerek anlaşmayı duyurdu\n\nTrabzonspor Başkanı Ertuğrul Doğan, gelecek hafta resmi olarak açıklayacakları yeni stadyum ve göğüs sponsorunu duyurdu.\n\nKaynak: NTV\n\n#Trabzonspor\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-10aa3c5b0e5d.jpg",
+          "key": "23ab58cacbfce986",
+          "text": "Rıdvan Dilmen'den Süper Lig'in ikinci yarısı için olay Galatasaray tahmini: Hem de 2 kez tekrarladı\n\nRıdvan Dilmen, lider Galatasaray'ın Trendyol Süper Lig'deki durumuna ilişkin açıklamada bulundu. Ünlü yorumcu,…\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-beff0c1d5ea6.jpg",
+          "key": "1ad1b8742bdf7a07",
+          "text": "SÜPER LİG | Trabzonspor - Çorum FK maçı ne zaman, saat kaçta, hangi kanalda? (İlk 11'ler)\n\nTrabzonspor, Trendyol Süper Lig'in 14. haftasında Arca Çorum FK ile karşılaşacak. Peki Trabzonspor - Çorum FK maçı ne zaman, saat…\n\nKaynak: NTV\n\n#Trabzonspor #SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-b5aa23836820.jpg",
+          "key": "4769d1aae3fb17eb",
+          "text": "Aziz Yıldırım'dan maç biter bitmez olay hamle! Tam 45 dakika sürdü\n\nFenerbahçe Başkanı Aziz Yıldırım, Başakşehir ile 2-2 berabere kalarak şampiyonluk yarışında ağır yara aldıkları maçın ardından sarı lacivertli takımın…\n\nKaynak: NTV\n\n#Fenerbahçe #Başakşehir\n\n-Nezih Spor"
+        }
+      ],
+      "scheduled": [
         {
           "asset": "nezihsport-f5be9c4ea898.jpg",
           "due_at": "2026-12-06T19:00:00+03:00",
@@ -1427,7 +1423,12 @@
         "edd50fa9d0b83607",
         "3c25f63680027bca",
         "92393a0102aa4a4b",
-        "cf52515a0a44f810"
+        "cf52515a0a44f810",
+        "34ed64abe9ee5899",
+        "96717e7da9c0b1d5",
+        "c44254817cdedcfc",
+        "1075a25160f48b3f",
+        "84b0b33c2ce42e24"
       ]
     }
   }
