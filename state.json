@@ -631,18 +631,7 @@
           "at": "2026-12-05T23:00:00+03:00"
         }
       ],
-      "rendered": [
-        {
-          "asset": "nezihsport-b31c58d85303.jpg",
-          "key": "1d0a366e979617dc",
-          "text": "Fenerbahçe, Başakşehir'e takıldı\n\nTrendyol Süper Lig'in 13. haftasında Fenerbahçe, Başakşehir'le 2-2 berabere kaldı.\n\nKaynak: NTV\n\n#Fenerbahçe #Başakşehir\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-9282e8125e12.jpg",
-          "key": "8732b9497f1ce5fe",
-          "text": "Manchester United olay maçı 3 golle kazandı\n\nPremier Lig'de Manchester United, Coventry City'yi 3-1 yendi. Kırmızı Şeytanlar ligde 11 maç sonra kazandı.\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
-        }
-      ],
+      "rendered": [],
       "scheduled": [
         {
           "asset": "nezihsport-9a524d029f4e.jpg",
@@ -685,6 +674,18 @@
           "due_at": "2026-12-06T21:00:00+03:00",
           "key": "d0832a973a4b3fbf",
           "post_id": "6b14a3766f7991d6c5f45893"
+        },
+        {
+          "asset": "nezihsport-b31c58d85303.jpg",
+          "due_at": "2026-12-06T23:00:00+03:00",
+          "key": "1d0a366e979617dc",
+          "post_id": "6b14f86c1c202fc1dc59fc20"
+        },
+        {
+          "asset": "nezihsport-9282e8125e12.jpg",
+          "due_at": "2026-12-07T09:00:00+03:00",
+          "key": "8732b9497f1ce5fe",
+          "post_id": "6b14f86d1835e1e9e91dcd3e"
         }
       ],
       "seen": [
