@@ -3,34 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-32a22d79ed00.jpg",
-          "at": "2026-11-16T11:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-f030841ab93d.jpg",
-          "at": "2026-11-16T13:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-9c08c4fee516.jpg",
-          "at": "2026-11-16T15:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-cf86d2c2f42a.jpg",
-          "at": "2026-11-16T17:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-59a870b406ce.jpg",
-          "at": "2026-11-16T19:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-f86cd6e703c6.jpg",
-          "at": "2026-11-16T21:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-76d3daef5010.jpg",
-          "at": "2026-11-16T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-267999f4abcc.jpg",
           "at": "2026-11-17T09:00:00+03:00"
         },
@@ -629,63 +601,85 @@
         {
           "asset": "nezihsport-9282e8125e12.jpg",
           "at": "2026-12-07T09:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-bec6bcdf95c4.jpg",
+          "at": "2026-12-07T11:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-67726e2c4c83.jpg",
+          "at": "2026-12-07T13:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-10aa3c5b0e5d.jpg",
+          "at": "2026-12-07T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-beff0c1d5ea6.jpg",
+          "at": "2026-12-07T17:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-b5aa23836820.jpg",
+          "at": "2026-12-07T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-c2ffa9b92d29.jpg",
+          "at": "2026-12-07T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-929c06f639bc.jpg",
+          "at": "2026-12-07T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-5e35475d7eb4.jpg",
-          "key": "83a1c398792ac36b",
-          "text": "Yabancılar şoka girdi! İşte Aziz Yıldırım'ın soyunma odasında söyledikleri ve aldığı yeni karar\n\nBaşakşehir maçı sonrası apar topar soyunma odasına inen Fenerbahçe Başkanı Aziz Yıldırım'ın yaptığı konuşmanın detayları…\n\nKaynak: NTV\n\n#Fenerbahçe #Başakşehir\n\n-Nezih Spor"
+          "asset": "nezihsport-ec70d8a3d838.jpg",
+          "key": "66f632f9b2627682",
+          "text": "Okan Buruk: \"Milli maç havasına dönüştürülmeye çalışıldığını görüyoruz\"\n\nŞampiyonlar Ligi'nde AEK Atina'ya konuk olacak Galatasaray'da teknik direktör Okan Buruk açıklamalarda bulundu.\n\nKaynak: NTV\n\n#Galatasaray #ŞampiyonlarLigi\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-2c1a92129036.jpg",
+          "key": "441f1840e19b4cde",
+          "text": "Süper Lig'de görünüm: 14. haftanın ardından puan durumu ve fikstür\n\nTrendyol Süper Lig'de 14. hafta sona erdi. Galatasaray liderliğini sürdürürken, Trabzonspor takip etti. Haftanın sürprizini Fenerbahçe yaşadı.\n\nKaynak: NTV\n\n#Galatasaray #Fenerbahçe\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-5c0022400c64.jpg",
+          "key": "dae638e04d0ec66d",
+          "text": "Fransa bu haberle çalkalanıyor: Mbappe'yi kaçırmak için birlik olmuşlar\n\nFransa basınına göre bir çete 15-18 arasındaki çocukları biraraya getirerek Kylian Mbappe'yi kaçırmak için plan yaptı. Fransız polisi 6 çocuğu tutukladı.\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-07cfe574c027.jpg",
+          "key": "5337f475f7af012e",
+          "text": "EURO 2028 elemeleri simüle edildi: Türkiye'nin doğrudan katılım ihtimali dikkat çekti\n\n2028 Avrupa Futbol Şampiyonası elemelerinde grupların belli olmasının ardından Football Meets Data, 54 ülkenin turnuvaya doğrudan katılma ihtimalini…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-4e09b60a2105.jpg",
+          "key": "11086bdb1da1ab02",
+          "text": "Mauro Icardi beş ülkeden gelen teklifleri geri çevirdi: Aklında tek bir yer var\n\nHenüz yeni bir takımla anlaşmayan Mauro Icardi'nin kariyerine İtalya'da devam etmek istediği öne sürüldü. Arjantinli golcünün bu doğrultuda birçok transfer…\n\nKaynak: NTV\n\n#Transfer\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-b1d12de2ae23.jpg",
+          "key": "0d2c060ec2a3a395",
+          "text": "Göztepe puanı 88'de kurtardı\n\nTrendyol Süper Lig'de 14. haftanın kapanış maçında Kasımpaşa-Göztepe maçı 1-1 sona erdi.\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-13148e4c36fe.jpg",
+          "key": "8e4a3b27b4338c5e",
+          "text": "Foden'ı dünya devi takip ediyor\n\nManchester City'de ilk 11'deki yeri tartışılmaya başlanan Phil Foden'a Bayern Münih talip oldu. Alman ekibinin teknik direktörü Vincent Kompany olası bir transfer için talep iletti.\n\nKaynak: NTV\n\n#Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-bec6bcdf95c4.jpg",
-          "due_at": "2026-12-07T11:00:00+03:00",
-          "key": "70b93b961415ce77",
-          "post_id": "6b15f613e73672f5f7d141a4"
-        },
-        {
-          "asset": "nezihsport-67726e2c4c83.jpg",
-          "due_at": "2026-12-07T13:00:00+03:00",
-          "key": "8ee88b4583df89a2",
-          "post_id": "6b15f61468318216faba32b1"
-        },
-        {
-          "asset": "nezihsport-10aa3c5b0e5d.jpg",
-          "due_at": "2026-12-07T15:00:00+03:00",
-          "key": "23ab58cacbfce986",
-          "post_id": "6b15f614e154bdb5d43192cf"
-        },
-        {
-          "asset": "nezihsport-beff0c1d5ea6.jpg",
-          "due_at": "2026-12-07T17:00:00+03:00",
-          "key": "1ad1b8742bdf7a07",
-          "post_id": "6b15f615e64ea5ccb4f44204"
-        },
-        {
-          "asset": "nezihsport-b5aa23836820.jpg",
-          "due_at": "2026-12-07T19:00:00+03:00",
-          "key": "4769d1aae3fb17eb",
-          "post_id": "6b15f615ae5ec0475a7aa10a"
-        },
-        {
-          "asset": "nezihsport-c2ffa9b92d29.jpg",
-          "due_at": "2026-12-07T21:00:00+03:00",
-          "key": "a418497f5256ac97",
-          "post_id": "6b1654c266486dea50aa2f66"
-        },
-        {
-          "asset": "nezihsport-929c06f639bc.jpg",
-          "due_at": "2026-12-07T23:00:00+03:00",
-          "key": "81e24223245eb085",
-          "post_id": "6b1654c3a5bed0ae3e450649"
-        },
         {
           "asset": "nezihsport-a7a0d6b41b65.jpg",
           "due_at": "2026-12-08T09:00:00+03:00",
           "key": "bf3aeb834de9581a",
           "post_id": "6b1654c3171fd13e2f717faa"
+        },
+        {
+          "asset": "nezihsport-5e35475d7eb4.jpg",
+          "due_at": "2026-12-08T11:00:00+03:00",
+          "key": "83a1c398792ac36b",
+          "post_id": "6b17335c754ea90735885e8a"
         }
       ],
       "seen": [
@@ -1436,7 +1430,14 @@
         "08972879ab8c7995",
         "d0832a973a4b3fbf",
         "1d0a366e979617dc",
-        "8732b9497f1ce5fe"
+        "8732b9497f1ce5fe",
+        "70b93b961415ce77",
+        "8ee88b4583df89a2",
+        "23ab58cacbfce986",
+        "1ad1b8742bdf7a07",
+        "4769d1aae3fb17eb",
+        "a418497f5256ac97",
+        "81e24223245eb085"
       ]
     }
   }
