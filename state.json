@@ -3,10 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-12951f89a80d.jpg",
-          "at": "2026-11-16T09:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-32a22d79ed00.jpg",
           "at": "2026-11-16T11:00:00+03:00"
         },
@@ -629,32 +625,20 @@
         {
           "asset": "nezihsport-b31c58d85303.jpg",
           "at": "2026-12-06T23:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-9282e8125e12.jpg",
+          "at": "2026-12-07T09:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-c2ffa9b92d29.jpg",
-          "key": "a418497f5256ac97",
-          "text": "Euro 2028 Elemeleri'nde Türkiye'nin rakipleri belli oldu! İşte maç takvimi ve tüm detaylar\n\nA Milli Futbol Takımı'nın da yer alacağı 2028 Avrupa Şampiyonası (EURO 2028) Elemeleri'nde grup kura çekimi gerçekleştirildi. Millilerin…\n\nKaynak: NTV\n\n#MilliTakım\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-929c06f639bc.jpg",
-          "key": "81e24223245eb085",
-          "text": "Belçika mı Almanya mı? Hacıosmanoğlu Millilerin son rakibini seçti\n\nTFF Başkanı İbrahim Hacıosmanoğlu, A Milli Takım'ın EURO 2028 Elemeleri'nde eşleştiği rakipleri değerlendirdi.\n\nKaynak: NTV\n\n#MilliTakım\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-a7a0d6b41b65.jpg",
-          "key": "bf3aeb834de9581a",
-          "text": "Galatasaray'da Osimhen depremi! İlk yarıyı kapattı, Fransa'ya gidiyor\n\nGalatasaray'da Victor Osimhen tedavi için Fransa'ya gidiyor. Nijeryalı yıldız Süper Lig'de ilk yarıyı kapattı.\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
+          "asset": "nezihsport-5e35475d7eb4.jpg",
+          "key": "83a1c398792ac36b",
+          "text": "Yabancılar şoka girdi! İşte Aziz Yıldırım'ın soyunma odasında söyledikleri ve aldığı yeni karar\n\nBaşakşehir maçı sonrası apar topar soyunma odasına inen Fenerbahçe Başkanı Aziz Yıldırım'ın yaptığı konuşmanın detayları…\n\nKaynak: NTV\n\n#Fenerbahçe #Başakşehir\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-9282e8125e12.jpg",
-          "due_at": "2026-12-07T09:00:00+03:00",
-          "key": "8732b9497f1ce5fe",
-          "post_id": "6b14f86d1835e1e9e91dcd3e"
-        },
         {
           "asset": "nezihsport-bec6bcdf95c4.jpg",
           "due_at": "2026-12-07T11:00:00+03:00",
@@ -684,6 +668,24 @@
           "due_at": "2026-12-07T19:00:00+03:00",
           "key": "4769d1aae3fb17eb",
           "post_id": "6b15f615ae5ec0475a7aa10a"
+        },
+        {
+          "asset": "nezihsport-c2ffa9b92d29.jpg",
+          "due_at": "2026-12-07T21:00:00+03:00",
+          "key": "a418497f5256ac97",
+          "post_id": "6b1654c266486dea50aa2f66"
+        },
+        {
+          "asset": "nezihsport-929c06f639bc.jpg",
+          "due_at": "2026-12-07T23:00:00+03:00",
+          "key": "81e24223245eb085",
+          "post_id": "6b1654c3a5bed0ae3e450649"
+        },
+        {
+          "asset": "nezihsport-a7a0d6b41b65.jpg",
+          "due_at": "2026-12-08T09:00:00+03:00",
+          "key": "bf3aeb834de9581a",
+          "post_id": "6b1654c3171fd13e2f717faa"
         }
       ],
       "seen": [
@@ -1433,7 +1435,8 @@
         "84b0b33c2ce42e24",
         "08972879ab8c7995",
         "d0832a973a4b3fbf",
-        "1d0a366e979617dc"
+        "1d0a366e979617dc",
+        "8732b9497f1ce5fe"
       ]
     }
   }
