@@ -3,14 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-40cd27d9a7a6.jpg",
-          "at": "2026-11-18T09:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-56379fe016dc.jpg",
-          "at": "2026-11-18T11:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-efedf9736135.jpg",
           "at": "2026-11-18T13:00:00+03:00"
         },
@@ -625,48 +617,29 @@
         {
           "asset": "nezihsport-4e09b60a2105.jpg",
           "at": "2026-12-08T23:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-b1d12de2ae23.jpg",
+          "at": "2026-12-09T09:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-13148e4c36fe.jpg",
+          "at": "2026-12-09T11:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-efecf8cf2836.jpg",
-          "key": "1f8760bfe30980f8",
-          "text": "Galatasaray'ın galibiyet serisi 90+2'de bitti: Aslan puanla dönüyor\n\nUEFA Şampiyonlar Ligi'nin altıncı haftasında AEK - Galatasaray maçı oynandı. Galatasaray rakibiyle 90+2'de yediği golle 3-3 berabere kaldı.\n\nKaynak: NTV\n\n#Galatasaray #ŞampiyonlarLigi\n\n-Nezih Spor"
+          "asset": "nezihsport-584e847dbd11.jpg",
+          "key": "fb6a5495977d8b89",
+          "text": "Yunan basını çarpıcı ifade kullandı! AEK-Galatasaray maçında yaşananlar ülkede gündeme oturdu\n\nGalatasaray, Şampiyonlar Ligi'ndeki 6. maçında deplasmanda AEK'le berabere kaldı. Yunan basını, uzatmalarda AEK'in attığı…\n\nKaynak: NTV\n\n#Galatasaray #ŞampiyonlarLigi\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-f0f1c92df194.jpg",
-          "key": "12da771d6b1b0368",
-          "text": "UEFA ülke puanı güncellendi: Galatasaray, AEK ile berabere kaldı\n\nUEFA Şampiyonlar Ligi'nin 6. haftasında Galatasaray, AEK ile deplasmanda 3-3 berabere kaldı. Maç biter bitmez UEFA ülke puanı hemen güncellendi. İşte…\n\nKaynak: NTV\n\n#Galatasaray #ŞampiyonlarLigi\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-1f0be576baf0.jpg",
-          "key": "0ccfe656905fb603",
-          "text": "1'i Süper Lig'den 20 futbolcu ve 4 hakem hakkında soruşturma başlatıldı\n\nFutbolcuların ve hakemlerin de yer aldığı yasa dışı bahis ve şike operasyonunda Mersin merkezli 25 ilde düğmeye basıldı. Yapılan operasyonda 55 şüpheli gözaltına…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-8447360b5fcd.jpg",
-          "key": "b31932bdd5b2abfe",
-          "text": "AEK-Galatasaray maçında ortalık karıştı! Okan Buruk'a müdahale sonrası olanlar oldu\n\nAEK ile Galatasaray arasında oynanan maçın uzatma anlarında saha karıştı. Galatasaray Teknik Direktörü Okan Buruk müdahale sonrası yerde kalırken…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-3a61026756d9.jpg",
-          "key": "308723b9320bd106",
-          "text": "Emre Belözoğlu gördüğü tabloyu saklamadı: Fenerbahçe için dikkat çeken teşhis\n\nFenerbahçe'de teknik direktör Emre Belözoğlu LASK maçı öncesinde basın toplantısında açıklamalarda bulundu. Emre Belözoğlu, geldiğinden beri takımda öz…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+          "asset": "nezihsport-72f5bf0058b4.jpg",
+          "key": "fdf9b47419e8a863",
+          "text": "Gazeteler AEK-Galatasaray maçını böyle gördü, olay başlıklar var | Sporun manşetleri\n\nGünün spor manşetlerinde en yeni gelişmeler ve transfer haberleri sizlerle. 9 Aralık 2026 tarihli gazetelerin spor sayfalarına 1 dakikada…\n\nKaynak: NTV\n\n#Galatasaray #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-b1d12de2ae23.jpg",
-          "due_at": "2026-12-09T09:00:00+03:00",
-          "key": "0d2c060ec2a3a395",
-          "post_id": "6b17d3aabd0c3ba47c0d5930"
-        },
-        {
-          "asset": "nezihsport-13148e4c36fe.jpg",
-          "due_at": "2026-12-09T11:00:00+03:00",
-          "key": "8e4a3b27b4338c5e",
-          "post_id": "6b17d3ab3faee62906b62e39"
-        },
         {
           "asset": "nezihsport-4d5a45172538.jpg",
           "due_at": "2026-12-09T13:00:00+03:00",
@@ -678,6 +651,36 @@
           "due_at": "2026-12-09T15:00:00+03:00",
           "key": "8e0bb966d9f8dc2d",
           "post_id": "6b188db79957367466407d7b"
+        },
+        {
+          "asset": "nezihsport-efecf8cf2836.jpg",
+          "due_at": "2026-12-09T17:00:00+03:00",
+          "key": "1f8760bfe30980f8",
+          "post_id": "6b192347d0d0d7b6116552ce"
+        },
+        {
+          "asset": "nezihsport-f0f1c92df194.jpg",
+          "due_at": "2026-12-09T19:00:00+03:00",
+          "key": "12da771d6b1b0368",
+          "post_id": "6b192347d0d0d7b611655302"
+        },
+        {
+          "asset": "nezihsport-1f0be576baf0.jpg",
+          "due_at": "2026-12-09T21:00:00+03:00",
+          "key": "0ccfe656905fb603",
+          "post_id": "6b192348a408a7127a8b5f37"
+        },
+        {
+          "asset": "nezihsport-8447360b5fcd.jpg",
+          "due_at": "2026-12-09T23:00:00+03:00",
+          "key": "b31932bdd5b2abfe",
+          "post_id": "6b192348d0d0d7b61165546d"
+        },
+        {
+          "asset": "nezihsport-3a61026756d9.jpg",
+          "due_at": "2026-12-10T09:00:00+03:00",
+          "key": "308723b9320bd106",
+          "post_id": "6b192349a408a7127a8b5fc5"
         }
       ],
       "seen": [
@@ -1442,7 +1445,9 @@
         "441f1840e19b4cde",
         "dae638e04d0ec66d",
         "5337f475f7af012e",
-        "11086bdb1da1ab02"
+        "11086bdb1da1ab02",
+        "0d2c060ec2a3a395",
+        "8e4a3b27b4338c5e"
       ]
     }
   }
