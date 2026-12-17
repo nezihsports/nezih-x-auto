@@ -3,14 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-90eed4ee5548.jpg",
-          "at": "2026-11-26T21:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-c609e54e99bb.jpg",
-          "at": "2026-11-26T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-56250599ef62.jpg",
           "at": "2026-11-27T09:00:00+03:00"
         },
@@ -561,43 +553,29 @@
         {
           "asset": "nezihsport-942ed648b99d.jpg",
           "at": "2026-12-17T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-f307d7e6e9a1.jpg",
+          "at": "2026-12-17T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-e29715681010.jpg",
+          "at": "2026-12-17T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-24d1a41bd9e8.jpg",
-          "key": "ce8d4756654359b6",
-          "text": "Fenerbahçe'nin sır gibi saklanan 2 forvet adayı da duyuruldu! Ülkede onu konuşmayan kimse yok\n\nTransfer çalışmalarını sürdüren Fenerbahçe için İtalyanlar, 2 golcünün ismini açıkladı. Sarı-lacivertlilerin bu isimlerin…\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
+          "asset": "nezihsport-9151405533df.jpg",
+          "key": "5a54b880a403329d",
+          "text": "Kızılyıldız - Trabzonspor (Canlı anlatım)\n\nUEFA Konferans Ligi'nde Trabzonspor, Kızılyıldız'a konuk oluyor. Maça dair tüm detaylar ntvspor.net'te.\n\nKaynak: NTV\n\n#Trabzonspor #KonferansLigi\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-78843b5b5d48.jpg",
-          "key": "262ef122bd314459",
-          "text": "Şampiyonluk yarışı transfere taşındı: Beşiktaş ve Galatasaray, 20 milyon euroluk stoperin peşinde\n\nBeşiktaş ve Galatasaray'ın transferde karşı karşıya geldiği öne sürüldü. İki ezeli rakibin, Sevilla forması giyen stoper…\n\nKaynak: NTV\n\n#Galatasaray #Beşiktaş\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-df5b68aaf7d7.jpg",
-          "key": "6a11df67daf2fd20",
-          "text": "Acun Ilıcalı, Hull City için acı haberi verdi! İngilizler şokta, başlarından aşağı kaynar su döküldü\n\nHull City'nin sahibi Acun Ilıcalı katıldığı bir davette şok bir açıklamada bulundu. Ilıcalı, takımın yıldız golcüsü Oli McBurnie'nin…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-e4f273d2806f.jpg",
-          "key": "1a289b3287f8dad8",
-          "text": "Mourinho'nun Trabzonspor'dan alamadığı yıldız Galatasaray'a! Kulüp doğruladı iddiası\n\nJose Mourinho'nun Benfica döneminde Trabzonspor'dan istediği futbolcunun Galatasaray'ın radarında olduğu belirtiliyor. Söz konusu…\n\nKaynak: NTV\n\n#Galatasaray #Trabzonspor\n\n-Nezih Spor"
+          "asset": "nezihsport-1155da179bc4.jpg",
+          "key": "7b47dc70dc355134",
+          "text": "Sezon başında Fenerbahçe'yi reddetmişlerdi! Şimdi kendileri teklif ediyor\n\nSezon başında Corinthians'tan Breno Bidon'u transfer etmek isteyen ancak reddedilen Fenerbahçe'ye bu kez Brezilya ekibi oyuncuyu teklif etti.\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-f307d7e6e9a1.jpg",
-          "due_at": "2026-12-17T21:00:00+03:00",
-          "key": "39314928ef94e787",
-          "post_id": "6b233dfb9cdc00899a6c23b5"
-        },
-        {
-          "asset": "nezihsport-e29715681010.jpg",
-          "due_at": "2026-12-17T23:00:00+03:00",
-          "key": "569017b1a217e4fc",
-          "post_id": "6b233dfc9cdc00899a6c23b6"
-        },
         {
           "asset": "nezihsport-aba5f81a338c.jpg",
           "due_at": "2026-12-18T09:00:00+03:00",
@@ -615,6 +593,30 @@
           "due_at": "2026-12-18T13:00:00+03:00",
           "key": "ab34c15b87e19d28",
           "post_id": "6b241e5af3cc4cb5c3aed29c"
+        },
+        {
+          "asset": "nezihsport-24d1a41bd9e8.jpg",
+          "due_at": "2026-12-18T15:00:00+03:00",
+          "key": "ce8d4756654359b6",
+          "post_id": "6b24586bc0c7ba1de15977c1"
+        },
+        {
+          "asset": "nezihsport-78843b5b5d48.jpg",
+          "due_at": "2026-12-18T17:00:00+03:00",
+          "key": "262ef122bd314459",
+          "post_id": "6b24586b1944729d888c67b6"
+        },
+        {
+          "asset": "nezihsport-df5b68aaf7d7.jpg",
+          "due_at": "2026-12-18T19:00:00+03:00",
+          "key": "6a11df67daf2fd20",
+          "post_id": "6b24586c4487d8c969011576"
+        },
+        {
+          "asset": "nezihsport-e4f273d2806f.jpg",
+          "due_at": "2026-12-18T21:00:00+03:00",
+          "key": "1a289b3287f8dad8",
+          "post_id": "6b24586cc0c7ba1de1597827"
         }
       ],
       "seen": [
@@ -1433,7 +1435,9 @@
         "849903688c7cb6f6",
         "bda86b595d2467bb",
         "699ca43337fe94cb",
-        "bb17df1bb3f4c45e"
+        "bb17df1bb3f4c45e",
+        "39314928ef94e787",
+        "569017b1a217e4fc"
       ]
     }
   }
