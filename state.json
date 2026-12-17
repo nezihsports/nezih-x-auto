@@ -3,22 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-34145da50f2b.jpg",
-          "at": "2026-11-26T13:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-9c11dd061960.jpg",
-          "at": "2026-11-26T15:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-998588cd1af6.jpg",
-          "at": "2026-11-26T17:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-413b9b70001f.jpg",
-          "at": "2026-11-26T19:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-90eed4ee5548.jpg",
           "at": "2026-11-26T21:00:00+03:00"
         },
@@ -561,45 +545,47 @@
         {
           "asset": "nezihsport-a08e7105c511.jpg",
           "at": "2026-12-17T11:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-761330c37e6f.jpg",
+          "at": "2026-12-17T13:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-8e2c61a4d07d.jpg",
+          "at": "2026-12-17T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-def3603c3110.jpg",
+          "at": "2026-12-17T17:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-942ed648b99d.jpg",
+          "at": "2026-12-17T19:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-1c001365476d.jpg",
-          "key": "b76c807d1936360b",
-          "text": "Osimhen onun tek cümlesine alındı! Galatasaraylı o futbolcunun adı ortaya çıktı, antrenmanda demiş\n\nGeçtiğimiz gün yaptığı açıklamalarla gündem olan Victor Osimhen ile ilgili dikkat çeken bir iddia ortaya atıldı. Nijeryalı yıldızın,…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+          "asset": "nezihsport-24d1a41bd9e8.jpg",
+          "key": "ce8d4756654359b6",
+          "text": "Fenerbahçe'nin sır gibi saklanan 2 forvet adayı da duyuruldu! Ülkede onu konuşmayan kimse yok\n\nTransfer çalışmalarını sürdüren Fenerbahçe için İtalyanlar, 2 golcünün ismini açıkladı. Sarı-lacivertlilerin bu isimlerin…\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-3cfc49aa2534.jpg",
-          "key": "ab34c15b87e19d28",
-          "text": "Seyirci ortalaması en yüksek takımlar! Bursaspor ve Amedspor da listede, 'Dört büyükler' kaçıncı?\n\n2026 yılında resmi maçlardaki seyirci ortalamaları en yüksek takımlar açıklandı. Türkiye'den 'Dört büyükler'in yanı sıra Bursaspor ve…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+          "asset": "nezihsport-78843b5b5d48.jpg",
+          "key": "262ef122bd314459",
+          "text": "Şampiyonluk yarışı transfere taşındı: Beşiktaş ve Galatasaray, 20 milyon euroluk stoperin peşinde\n\nBeşiktaş ve Galatasaray'ın transferde karşı karşıya geldiği öne sürüldü. İki ezeli rakibin, Sevilla forması giyen stoper…\n\nKaynak: NTV\n\n#Galatasaray #Beşiktaş\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-df5b68aaf7d7.jpg",
+          "key": "6a11df67daf2fd20",
+          "text": "Acun Ilıcalı, Hull City için acı haberi verdi! İngilizler şokta, başlarından aşağı kaynar su döküldü\n\nHull City'nin sahibi Acun Ilıcalı katıldığı bir davette şok bir açıklamada bulundu. Ilıcalı, takımın yıldız golcüsü Oli McBurnie'nin…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-e4f273d2806f.jpg",
+          "key": "1a289b3287f8dad8",
+          "text": "Mourinho'nun Trabzonspor'dan alamadığı yıldız Galatasaray'a! Kulüp doğruladı iddiası\n\nJose Mourinho'nun Benfica döneminde Trabzonspor'dan istediği futbolcunun Galatasaray'ın radarında olduğu belirtiliyor. Söz konusu…\n\nKaynak: NTV\n\n#Galatasaray #Trabzonspor\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-761330c37e6f.jpg",
-          "due_at": "2026-12-17T13:00:00+03:00",
-          "key": "849903688c7cb6f6",
-          "post_id": "6b22e3b25ee1b74468d2597f"
-        },
-        {
-          "asset": "nezihsport-8e2c61a4d07d.jpg",
-          "due_at": "2026-12-17T15:00:00+03:00",
-          "key": "bda86b595d2467bb",
-          "post_id": "6b22e3b2c1701d64949ffad1"
-        },
-        {
-          "asset": "nezihsport-def3603c3110.jpg",
-          "due_at": "2026-12-17T17:00:00+03:00",
-          "key": "699ca43337fe94cb",
-          "post_id": "6b233dfa55ab2eb5f034141f"
-        },
-        {
-          "asset": "nezihsport-942ed648b99d.jpg",
-          "due_at": "2026-12-17T19:00:00+03:00",
-          "key": "bb17df1bb3f4c45e",
-          "post_id": "6b233dfb9d055cc19db5a604"
-        },
         {
           "asset": "nezihsport-f307d7e6e9a1.jpg",
           "due_at": "2026-12-17T21:00:00+03:00",
@@ -617,6 +603,18 @@
           "due_at": "2026-12-18T09:00:00+03:00",
           "key": "2ffd92891071b235",
           "post_id": "6b233dfc9cdc00899a6c23b7"
+        },
+        {
+          "asset": "nezihsport-1c001365476d.jpg",
+          "due_at": "2026-12-18T11:00:00+03:00",
+          "key": "b76c807d1936360b",
+          "post_id": "6b241e5a21fcde8f6c7d5b01"
+        },
+        {
+          "asset": "nezihsport-3cfc49aa2534.jpg",
+          "due_at": "2026-12-18T13:00:00+03:00",
+          "key": "ab34c15b87e19d28",
+          "post_id": "6b241e5af3cc4cb5c3aed29c"
         }
       ],
       "seen": [
@@ -1431,7 +1429,11 @@
         "8f8383658152dfea",
         "e2ea0e4a7db44734",
         "4cf4793ea2303453",
-        "a64babdbc76d314f"
+        "a64babdbc76d314f",
+        "849903688c7cb6f6",
+        "bda86b595d2467bb",
+        "699ca43337fe94cb",
+        "bb17df1bb3f4c45e"
       ]
     }
   }
