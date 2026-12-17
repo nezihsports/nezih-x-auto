@@ -3,14 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-3f8cf97a9082.jpg",
-          "at": "2026-11-26T09:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-988c004b541d.jpg",
-          "at": "2026-11-26T11:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-34145da50f2b.jpg",
           "at": "2026-11-26T13:00:00+03:00"
         },
@@ -561,22 +553,29 @@
         {
           "asset": "nezihsport-d57c7445becf.jpg",
           "at": "2026-12-16T21:00:00+03:00"
-        }
-      ],
-      "rendered": [],
-      "scheduled": [
+        },
         {
           "asset": "nezihsport-75ce8a9c751a.jpg",
-          "due_at": "2026-12-17T09:00:00+03:00",
-          "key": "4cf4793ea2303453",
-          "post_id": "6b22e3b01ec38a1df2356393"
+          "at": "2026-12-17T09:00:00+03:00"
         },
         {
           "asset": "nezihsport-a08e7105c511.jpg",
-          "due_at": "2026-12-17T11:00:00+03:00",
-          "key": "a64babdbc76d314f",
-          "post_id": "6b22e3b13cd13139e9c7abb3"
+          "at": "2026-12-17T11:00:00+03:00"
+        }
+      ],
+      "rendered": [
+        {
+          "asset": "nezihsport-1c001365476d.jpg",
+          "key": "b76c807d1936360b",
+          "text": "Osimhen onun tek cümlesine alındı! Galatasaraylı o futbolcunun adı ortaya çıktı, antrenmanda demiş\n\nGeçtiğimiz gün yaptığı açıklamalarla gündem olan Victor Osimhen ile ilgili dikkat çeken bir iddia ortaya atıldı. Nijeryalı yıldızın,…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
         },
+        {
+          "asset": "nezihsport-3cfc49aa2534.jpg",
+          "key": "ab34c15b87e19d28",
+          "text": "Seyirci ortalaması en yüksek takımlar! Bursaspor ve Amedspor da listede, 'Dört büyükler' kaçıncı?\n\n2026 yılında resmi maçlardaki seyirci ortalamaları en yüksek takımlar açıklandı. Türkiye'den 'Dört büyükler'in yanı sıra Bursaspor ve…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+        }
+      ],
+      "scheduled": [
         {
           "asset": "nezihsport-761330c37e6f.jpg",
           "due_at": "2026-12-17T13:00:00+03:00",
@@ -1430,7 +1429,9 @@
         "d8f8aee9d8dc92ce",
         "03d2aec43634e9d2",
         "8f8383658152dfea",
-        "e2ea0e4a7db44734"
+        "e2ea0e4a7db44734",
+        "4cf4793ea2303453",
+        "a64babdbc76d314f"
       ]
     }
   }
