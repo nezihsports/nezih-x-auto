@@ -3,10 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-3c5f1dab8bee.jpg",
-          "at": "2026-11-25T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-3f8cf97a9082.jpg",
           "at": "2026-11-26T09:00:00+03:00"
         },
@@ -567,33 +563,7 @@
           "at": "2026-12-16T21:00:00+03:00"
         }
       ],
-      "rendered": [
-        {
-          "asset": "nezihsport-def3603c3110.jpg",
-          "key": "699ca43337fe94cb",
-          "text": "Galatasaray bitiremedi, Trabzonspor büyük bomba için pimi çekti: Ermedin Demirovic\n\nSezon başında Galatasaray'ın gündemine gelen Ermedin Demirovic için Trabzonspor devreye girdi. Stuttgart'ın oyuncuyu gözden çıkarmasının…\n\nKaynak: NTV\n\n#Galatasaray #Trabzonspor\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-942ed648b99d.jpg",
-          "key": "bb17df1bb3f4c45e",
-          "text": "Arda Turan için beklenen haber Ukrayna'dan geldi: Yönetim kararını çoktan vermiş\n\nShakhtar Donetsk'te alınan başarısız sonuçların ardından teknik direktör Arda Turan'ın geleceğine ilişkin kararın verildiği iddiası ortaya atıldı.\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-f307d7e6e9a1.jpg",
-          "key": "39314928ef94e787",
-          "text": "Marco Silva'dan beklenen açıklama geldi: Beşiktaş'ın gündemindeki Lukebakio için transfer yanıtı\n\nAdı Beşiktaş ile transfer dedikodularına karışan Dodi Lukebakio için Benfica Teknik Direktörü Marco Silva'dan beklenen açıklama…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-e29715681010.jpg",
-          "key": "569017b1a217e4fc",
-          "text": "Ve Inter'de Hakan Çalhanoğlu bilmecesi çözülüyor: Süper Lig ihtimali için kararını verdi\n\nInter'deki sözleşmesi sezon sonunda biten ve bir dönem Türkiye seçeneğini de değerlendiren Hakan Çalhanoğlu'nun geleceği netleşiyor.…\n\nKaynak: NTV\n\n#Transfer #SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-aba5f81a338c.jpg",
-          "key": "2ffd92891071b235",
-          "text": "Federico Chiesa için Süper Lig bombası: Liverpool'un beklediği tek şey var\n\nLiverpool'da forma şansı bulmakta zorlanan Federico Chiesa'nın ocak ayında takımdan ayrılması gündeme geldi. İtalyan yıldıza Türkiye'den de ilgi olduğu…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
-        }
-      ],
+      "rendered": [],
       "scheduled": [
         {
           "asset": "nezihsport-75ce8a9c751a.jpg",
@@ -618,6 +588,36 @@
           "due_at": "2026-12-17T15:00:00+03:00",
           "key": "bda86b595d2467bb",
           "post_id": "6b22e3b2c1701d64949ffad1"
+        },
+        {
+          "asset": "nezihsport-def3603c3110.jpg",
+          "due_at": "2026-12-17T17:00:00+03:00",
+          "key": "699ca43337fe94cb",
+          "post_id": "6b233dfa55ab2eb5f034141f"
+        },
+        {
+          "asset": "nezihsport-942ed648b99d.jpg",
+          "due_at": "2026-12-17T19:00:00+03:00",
+          "key": "bb17df1bb3f4c45e",
+          "post_id": "6b233dfb9d055cc19db5a604"
+        },
+        {
+          "asset": "nezihsport-f307d7e6e9a1.jpg",
+          "due_at": "2026-12-17T21:00:00+03:00",
+          "key": "39314928ef94e787",
+          "post_id": "6b233dfb9cdc00899a6c23b5"
+        },
+        {
+          "asset": "nezihsport-e29715681010.jpg",
+          "due_at": "2026-12-17T23:00:00+03:00",
+          "key": "569017b1a217e4fc",
+          "post_id": "6b233dfc9cdc00899a6c23b6"
+        },
+        {
+          "asset": "nezihsport-aba5f81a338c.jpg",
+          "due_at": "2026-12-18T09:00:00+03:00",
+          "key": "2ffd92891071b235",
+          "post_id": "6b233dfc9cdc00899a6c23b7"
         }
       ],
       "seen": [
