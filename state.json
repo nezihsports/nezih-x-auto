@@ -3,18 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-56250599ef62.jpg",
-          "at": "2026-11-27T09:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-dc5b21493413.jpg",
-          "at": "2026-11-27T11:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-9b7d9d5c1612.jpg",
-          "at": "2026-11-27T13:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-bae95a044a07.jpg",
           "at": "2026-11-27T15:00:00+03:00"
         },
@@ -561,28 +549,38 @@
         {
           "asset": "nezihsport-e29715681010.jpg",
           "at": "2026-12-17T23:00:00+03:00"
-        }
-      ],
-      "rendered": [],
-      "scheduled": [
+        },
         {
           "asset": "nezihsport-aba5f81a338c.jpg",
-          "due_at": "2026-12-18T09:00:00+03:00",
-          "key": "2ffd92891071b235",
-          "post_id": "6b233dfc9cdc00899a6c23b7"
+          "at": "2026-12-18T09:00:00+03:00"
         },
         {
           "asset": "nezihsport-1c001365476d.jpg",
-          "due_at": "2026-12-18T11:00:00+03:00",
-          "key": "b76c807d1936360b",
-          "post_id": "6b241e5a21fcde8f6c7d5b01"
+          "at": "2026-12-18T11:00:00+03:00"
         },
         {
           "asset": "nezihsport-3cfc49aa2534.jpg",
-          "due_at": "2026-12-18T13:00:00+03:00",
-          "key": "ab34c15b87e19d28",
-          "post_id": "6b241e5af3cc4cb5c3aed29c"
+          "at": "2026-12-18T13:00:00+03:00"
+        }
+      ],
+      "rendered": [
+        {
+          "asset": "nezihsport-f3c152d27d59.jpg",
+          "key": "263f2aee2478d3e9",
+          "text": "Dursun Özbek illallah edip kararı iletti: İki futbolcu da hiçbir yere gitmeyecek\n\nBarış Alper Yılmaz ve Yunus Akgün'e ilgi olduğu ve bu ilginin Galatasaray yönetimini rahatsız ettiği iddia edildi. Sarı-kırmızılıların iki futbolcunun…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
         },
+        {
+          "asset": "nezihsport-b072f45954c4.jpg",
+          "key": "e1bfd753eba3305b",
+          "text": "Osimhen'in canlı yayındaki sansasyonel açıklaması sonrası Galatasaray anında kararı verdi\n\nGalatasaray'da Victor Osimhen geçtiğimiz gün katıldığı ödül töreninde çarpıcı açıklamalarda bulunmuştu. Sarı-kırmızılı yönetim, Nijeryalı…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-514ee3c63610.jpg",
+          "key": "ba52273787d91fb2",
+          "text": "Hakemler soruşturması kapsamında 2'si eski futbolcu 6 kişi gözaltına alındı\n\nSON DAKİKA HABERİ: Hakemler soruşturması kapsamında, tutuklu hakem Yasin Kol’dan ele geçirilen dijital materyallere ilişkin hazırlanan bilirkişi raporu…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+        }
+      ],
+      "scheduled": [
         {
           "asset": "nezihsport-24d1a41bd9e8.jpg",
           "due_at": "2026-12-18T15:00:00+03:00",
@@ -1438,7 +1436,10 @@
         "699ca43337fe94cb",
         "bb17df1bb3f4c45e",
         "39314928ef94e787",
-        "569017b1a217e4fc"
+        "569017b1a217e4fc",
+        "2ffd92891071b235",
+        "b76c807d1936360b",
+        "ab34c15b87e19d28"
       ]
     }
   }
