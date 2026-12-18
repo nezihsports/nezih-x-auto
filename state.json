@@ -563,18 +563,7 @@
           "at": "2026-12-17T23:00:00+03:00"
         }
       ],
-      "rendered": [
-        {
-          "asset": "nezihsport-9151405533df.jpg",
-          "key": "5a54b880a403329d",
-          "text": "Kızılyıldız - Trabzonspor (Canlı anlatım)\n\nUEFA Konferans Ligi'nde Trabzonspor, Kızılyıldız'a konuk oluyor. Maça dair tüm detaylar ntvspor.net'te.\n\nKaynak: NTV\n\n#Trabzonspor #KonferansLigi\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-1155da179bc4.jpg",
-          "key": "7b47dc70dc355134",
-          "text": "Sezon başında Fenerbahçe'yi reddetmişlerdi! Şimdi kendileri teklif ediyor\n\nSezon başında Corinthians'tan Breno Bidon'u transfer etmek isteyen ancak reddedilen Fenerbahçe'ye bu kez Brezilya ekibi oyuncuyu teklif etti.\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
-        }
-      ],
+      "rendered": [],
       "scheduled": [
         {
           "asset": "nezihsport-aba5f81a338c.jpg",
@@ -617,6 +606,18 @@
           "due_at": "2026-12-18T21:00:00+03:00",
           "key": "1a289b3287f8dad8",
           "post_id": "6b24586cc0c7ba1de1597827"
+        },
+        {
+          "asset": "nezihsport-9151405533df.jpg",
+          "due_at": "2026-12-18T23:00:00+03:00",
+          "key": "5a54b880a403329d",
+          "post_id": "6b24af9d1944729d88a91098"
+        },
+        {
+          "asset": "nezihsport-1155da179bc4.jpg",
+          "due_at": "2026-12-19T09:00:00+03:00",
+          "key": "7b47dc70dc355134",
+          "post_id": "6b24af9e1944729d88a91099"
         }
       ],
       "seen": [
