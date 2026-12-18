@@ -3,14 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-431f48aad335.jpg",
-          "at": "2026-11-27T21:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-5bc64c7a793f.jpg",
-          "at": "2026-11-27T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-767f1d204d63.jpg",
           "at": "2026-11-28T09:00:00+03:00"
         },
@@ -561,38 +553,29 @@
         {
           "asset": "nezihsport-df5b68aaf7d7.jpg",
           "at": "2026-12-18T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-e4f273d2806f.jpg",
+          "at": "2026-12-18T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-9151405533df.jpg",
+          "at": "2026-12-18T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-a5a8fef4ab23.jpg",
-          "key": "8b6f5ef1e47452d0",
-          "text": "Kasımpaşa-Fenerbahçe (Canlı anlatım)\n\nTrendyol Süper Lig'in 16. haftasında Fenerbahçe, Kasımpaşa'ya konuk oluyor. Bu maçın canlı anlatımı ve maça dair gelişmeler ntvspor.net'te...\n\nKaynak: NTV\n\n#Fenerbahçe #SüperLig\n\n-Nezih Spor"
+          "asset": "nezihsport-5a134dfbe24f.jpg",
+          "key": "14f5fb1fcd9af797",
+          "text": "Fenerbahçe, Kasımpaşa deplasmanından golsüz beraberlikle ayrıldı\n\nTrendyol Süper Lig'in 16. haftasında Fenerbahçe, Kasımpaşa ile deplasmanda 0-0 berabere kaldı.\n\nKaynak: NTV\n\n#Fenerbahçe #SüperLig\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-3e61cf787262.jpg",
-          "key": "054a9582350f8285",
-          "text": "Ve Gençlerbirliği, Galatasaray'dan 2 ismi resmen duyurdu: Ara transferde ilk bombalar patladı\n\nGençlerbirliği Başkanı Ali Osman Avşar, Galatasaray'dan Nhaga ve Kazımcan Karataş'ı transfer etmek istediklerini duyurdu.\n\nKaynak: NTV\n\n#Galatasaray #Transfer\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-df0a208c5e03.jpg",
-          "key": "a42980094af5203b",
-          "text": "Ve Fenerbahçe, Oosterwolde transferinde bu şartları kabul etti\n\nFenerbahçe'de Jayden Oosterwolde adım adım ayrılığa yaklaşıyor. İtalyan basını, sarı-lacivertlilerin Oosterwolde için kabul ettiği şartları haberleştirdi.\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
+          "asset": "nezihsport-194ac5d8a3e3.jpg",
+          "key": "e35fa3bbc4434731",
+          "text": "Emre Belözoğlu'ndan futbolcularına uyarı, sosyal medyaya tepki! \"Fenerbahçe'de fazla yaşanıyor\"\n\nEmre Belözoğlu, takım içiyle ilgili iddialara sert yanıt verdi. Sosyal medyanın oyuncu motivasyonunu etkilediğini belirten Belözoğlu,…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-e4f273d2806f.jpg",
-          "due_at": "2026-12-18T21:00:00+03:00",
-          "key": "1a289b3287f8dad8",
-          "post_id": "6b24586cc0c7ba1de1597827"
-        },
-        {
-          "asset": "nezihsport-9151405533df.jpg",
-          "due_at": "2026-12-18T23:00:00+03:00",
-          "key": "5a54b880a403329d",
-          "post_id": "6b24af9d1944729d88a91098"
-        },
         {
           "asset": "nezihsport-1155da179bc4.jpg",
           "due_at": "2026-12-19T09:00:00+03:00",
@@ -616,6 +599,24 @@
           "due_at": "2026-12-19T15:00:00+03:00",
           "key": "ba52273787d91fb2",
           "post_id": "6b256f82582f23ac1bf76f7b"
+        },
+        {
+          "asset": "nezihsport-a5a8fef4ab23.jpg",
+          "due_at": "2026-12-19T17:00:00+03:00",
+          "key": "8b6f5ef1e47452d0",
+          "post_id": "6b25a770bbeddcdd504e381c"
+        },
+        {
+          "asset": "nezihsport-3e61cf787262.jpg",
+          "due_at": "2026-12-19T19:00:00+03:00",
+          "key": "054a9582350f8285",
+          "post_id": "6b25a77154df89886e649d18"
+        },
+        {
+          "asset": "nezihsport-df0a208c5e03.jpg",
+          "due_at": "2026-12-19T21:00:00+03:00",
+          "key": "a42980094af5203b",
+          "post_id": "6b25a772bbeddcdd504e3951"
         }
       ],
       "seen": [
@@ -1442,7 +1443,9 @@
         "ab34c15b87e19d28",
         "ce8d4756654359b6",
         "262ef122bd314459",
-        "6a11df67daf2fd20"
+        "6a11df67daf2fd20",
+        "1a289b3287f8dad8",
+        "5a54b880a403329d"
       ]
     }
   }
