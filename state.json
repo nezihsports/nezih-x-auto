@@ -3,18 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-bae95a044a07.jpg",
-          "at": "2026-11-27T15:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-d6072e60e489.jpg",
-          "at": "2026-11-27T17:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-ddef84c7451c.jpg",
-          "at": "2026-11-27T19:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-431f48aad335.jpg",
           "at": "2026-11-27T21:00:00+03:00"
         },
@@ -561,44 +549,38 @@
         {
           "asset": "nezihsport-3cfc49aa2534.jpg",
           "at": "2026-12-18T13:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-24d1a41bd9e8.jpg",
+          "at": "2026-12-18T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-78843b5b5d48.jpg",
+          "at": "2026-12-18T17:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-df5b68aaf7d7.jpg",
+          "at": "2026-12-18T19:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-f3c152d27d59.jpg",
-          "key": "263f2aee2478d3e9",
-          "text": "Dursun Özbek illallah edip kararı iletti: İki futbolcu da hiçbir yere gitmeyecek\n\nBarış Alper Yılmaz ve Yunus Akgün'e ilgi olduğu ve bu ilginin Galatasaray yönetimini rahatsız ettiği iddia edildi. Sarı-kırmızılıların iki futbolcunun…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+          "asset": "nezihsport-a5a8fef4ab23.jpg",
+          "key": "8b6f5ef1e47452d0",
+          "text": "Kasımpaşa-Fenerbahçe (Canlı anlatım)\n\nTrendyol Süper Lig'in 16. haftasında Fenerbahçe, Kasımpaşa'ya konuk oluyor. Bu maçın canlı anlatımı ve maça dair gelişmeler ntvspor.net'te...\n\nKaynak: NTV\n\n#Fenerbahçe #SüperLig\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-b072f45954c4.jpg",
-          "key": "e1bfd753eba3305b",
-          "text": "Osimhen'in canlı yayındaki sansasyonel açıklaması sonrası Galatasaray anında kararı verdi\n\nGalatasaray'da Victor Osimhen geçtiğimiz gün katıldığı ödül töreninde çarpıcı açıklamalarda bulunmuştu. Sarı-kırmızılı yönetim, Nijeryalı…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+          "asset": "nezihsport-3e61cf787262.jpg",
+          "key": "054a9582350f8285",
+          "text": "Ve Gençlerbirliği, Galatasaray'dan 2 ismi resmen duyurdu: Ara transferde ilk bombalar patladı\n\nGençlerbirliği Başkanı Ali Osman Avşar, Galatasaray'dan Nhaga ve Kazımcan Karataş'ı transfer etmek istediklerini duyurdu.\n\nKaynak: NTV\n\n#Galatasaray #Transfer\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-514ee3c63610.jpg",
-          "key": "ba52273787d91fb2",
-          "text": "Hakemler soruşturması kapsamında 2'si eski futbolcu 6 kişi gözaltına alındı\n\nSON DAKİKA HABERİ: Hakemler soruşturması kapsamında, tutuklu hakem Yasin Kol’dan ele geçirilen dijital materyallere ilişkin hazırlanan bilirkişi raporu…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+          "asset": "nezihsport-df0a208c5e03.jpg",
+          "key": "a42980094af5203b",
+          "text": "Ve Fenerbahçe, Oosterwolde transferinde bu şartları kabul etti\n\nFenerbahçe'de Jayden Oosterwolde adım adım ayrılığa yaklaşıyor. İtalyan basını, sarı-lacivertlilerin Oosterwolde için kabul ettiği şartları haberleştirdi.\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-24d1a41bd9e8.jpg",
-          "due_at": "2026-12-18T15:00:00+03:00",
-          "key": "ce8d4756654359b6",
-          "post_id": "6b24586bc0c7ba1de15977c1"
-        },
-        {
-          "asset": "nezihsport-78843b5b5d48.jpg",
-          "due_at": "2026-12-18T17:00:00+03:00",
-          "key": "262ef122bd314459",
-          "post_id": "6b24586b1944729d888c67b6"
-        },
-        {
-          "asset": "nezihsport-df5b68aaf7d7.jpg",
-          "due_at": "2026-12-18T19:00:00+03:00",
-          "key": "6a11df67daf2fd20",
-          "post_id": "6b24586c4487d8c969011576"
-        },
         {
           "asset": "nezihsport-e4f273d2806f.jpg",
           "due_at": "2026-12-18T21:00:00+03:00",
@@ -616,6 +598,24 @@
           "due_at": "2026-12-19T09:00:00+03:00",
           "key": "7b47dc70dc355134",
           "post_id": "6b24af9e1944729d88a91099"
+        },
+        {
+          "asset": "nezihsport-f3c152d27d59.jpg",
+          "due_at": "2026-12-19T11:00:00+03:00",
+          "key": "263f2aee2478d3e9",
+          "post_id": "6b256f806fd6c774bcbb92ab"
+        },
+        {
+          "asset": "nezihsport-b072f45954c4.jpg",
+          "due_at": "2026-12-19T13:00:00+03:00",
+          "key": "e1bfd753eba3305b",
+          "post_id": "6b256f812b182f5020b7c459"
+        },
+        {
+          "asset": "nezihsport-514ee3c63610.jpg",
+          "due_at": "2026-12-19T15:00:00+03:00",
+          "key": "ba52273787d91fb2",
+          "post_id": "6b256f82582f23ac1bf76f7b"
         }
       ],
       "seen": [
@@ -1439,7 +1439,10 @@
         "569017b1a217e4fc",
         "2ffd92891071b235",
         "b76c807d1936360b",
-        "ab34c15b87e19d28"
+        "ab34c15b87e19d28",
+        "ce8d4756654359b6",
+        "262ef122bd314459",
+        "6a11df67daf2fd20"
       ]
     }
   }
