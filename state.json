@@ -563,18 +563,7 @@
           "at": "2026-12-19T23:00:00+03:00"
         }
       ],
-      "rendered": [
-        {
-          "asset": "nezihsport-2cd0677a1842.jpg",
-          "key": "fb09708e6dd3d05b",
-          "text": "Galatasaray evinde 89'da yıkıldı\n\nTrendyol Süper Lig'in 16. haftasında Galatasaray, Alanyaspor ile 1-1 berabere kaldı.\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-c27cf9957ce6.jpg",
-          "key": "4873b3c344f573a2",
-          "text": "Napoli maç kadrosuna almadı! Amir Rrahmani adım adım Beşiktaş'a\n\nAra transfer döneminde savunma hattını güçlendirmek isteyen Beşiktaş'ın, Napoli'den Amir Rrahmani ile temasa geçtiği öne sürüldü.\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
-        }
-      ],
+      "rendered": [],
       "scheduled": [
         {
           "asset": "nezihsport-194ac5d8a3e3.jpg",
@@ -617,6 +606,18 @@
           "due_at": "2026-12-20T21:00:00+03:00",
           "key": "63cb7fd959d26fc8",
           "post_id": "6b26eecd425e7504c45c367d"
+        },
+        {
+          "asset": "nezihsport-2cd0677a1842.jpg",
+          "due_at": "2026-12-20T23:00:00+03:00",
+          "key": "fb09708e6dd3d05b",
+          "post_id": "6b2716a48853afb10bf453bc"
+        },
+        {
+          "asset": "nezihsport-c27cf9957ce6.jpg",
+          "due_at": "2026-12-21T09:00:00+03:00",
+          "key": "4873b3c344f573a2",
+          "post_id": "6b2716a5ba690c34a10891fa"
         }
       ],
       "seen": [
