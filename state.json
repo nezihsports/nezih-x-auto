@@ -3,14 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-2fd59e02cc65.jpg",
-          "at": "2026-11-28T21:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-ace4e80d1a24.jpg",
-          "at": "2026-11-28T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-dba1fb531dc9.jpg",
           "at": "2026-11-29T09:00:00+03:00"
         },
@@ -561,38 +553,29 @@
         {
           "asset": "nezihsport-3e61cf787262.jpg",
           "at": "2026-12-19T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-df0a208c5e03.jpg",
+          "at": "2026-12-19T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-5a134dfbe24f.jpg",
+          "at": "2026-12-19T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-ef1b0bbfc1be.jpg",
-          "key": "d1a9e12611234ffc",
-          "text": "Galatasaray - Alanyaspor (Canlı anlatım)\n\nTrendyol Süper Lig'in 16. haftasında Galatasaray, Alanyaspor'u konuk ediyor. Maça dair detayları ntvspor.net'te bulabilirsiniz.\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
+          "asset": "nezihsport-2cd0677a1842.jpg",
+          "key": "fb09708e6dd3d05b",
+          "text": "Galatasaray evinde 89'da yıkıldı\n\nTrendyol Süper Lig'in 16. haftasında Galatasaray, Alanyaspor ile 1-1 berabere kaldı.\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-6a204ae42050.jpg",
-          "key": "0443f3887566572d",
-          "text": "Kocaelispor maçı öncesi Trabzonspor'da Mohamed Salah sevinci\n\nTedavi için İngiltere'ye giden Mohamed Salah'tan Trabzonspor'a müjdeli haber geldi. Mısırlı yıldız oyuncu, Kocaelispor maçı öncesinde Trabzon'a geldi.\n\nKaynak: NTV\n\n#Trabzonspor\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-4253ad7dee22.jpg",
-          "key": "63cb7fd959d26fc8",
-          "text": "Italiano görüştü ve ikna etti, koşa koşa geliyor! Beşiktaş transferde ilk bombayı patlattı\n\nBeşiktaş ara transferin ilk imzasına çok yakın. Siyah-beyazlıların Napoli'nin tecrübeli stoperi Amir Rrahmani ile anlaşmaya vardığı…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
+          "asset": "nezihsport-c27cf9957ce6.jpg",
+          "key": "4873b3c344f573a2",
+          "text": "Napoli maç kadrosuna almadı! Amir Rrahmani adım adım Beşiktaş'a\n\nAra transfer döneminde savunma hattını güçlendirmek isteyen Beşiktaş'ın, Napoli'den Amir Rrahmani ile temasa geçtiği öne sürüldü.\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-df0a208c5e03.jpg",
-          "due_at": "2026-12-19T21:00:00+03:00",
-          "key": "a42980094af5203b",
-          "post_id": "6b25a772bbeddcdd504e3951"
-        },
-        {
-          "asset": "nezihsport-5a134dfbe24f.jpg",
-          "due_at": "2026-12-19T23:00:00+03:00",
-          "key": "14f5fb1fcd9af797",
-          "post_id": "6b26003087352906befacc01"
-        },
         {
           "asset": "nezihsport-194ac5d8a3e3.jpg",
           "due_at": "2026-12-20T09:00:00+03:00",
@@ -616,6 +599,24 @@
           "due_at": "2026-12-20T15:00:00+03:00",
           "key": "0ee2be1a692736f8",
           "post_id": "6b26b19c425e7504c445685b"
+        },
+        {
+          "asset": "nezihsport-ef1b0bbfc1be.jpg",
+          "due_at": "2026-12-20T17:00:00+03:00",
+          "key": "d1a9e12611234ffc",
+          "post_id": "6b26eecc425e7504c45c367c"
+        },
+        {
+          "asset": "nezihsport-6a204ae42050.jpg",
+          "due_at": "2026-12-20T19:00:00+03:00",
+          "key": "0443f3887566572d",
+          "post_id": "6b26eeccba690c34a1fb5ac1"
+        },
+        {
+          "asset": "nezihsport-4253ad7dee22.jpg",
+          "due_at": "2026-12-20T21:00:00+03:00",
+          "key": "63cb7fd959d26fc8",
+          "post_id": "6b26eecd425e7504c45c367d"
         }
       ],
       "seen": [
@@ -1450,7 +1451,9 @@
         "e1bfd753eba3305b",
         "ba52273787d91fb2",
         "8b6f5ef1e47452d0",
-        "054a9582350f8285"
+        "054a9582350f8285",
+        "a42980094af5203b",
+        "14f5fb1fcd9af797"
       ]
     }
   }
