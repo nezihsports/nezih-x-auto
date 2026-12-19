@@ -3,18 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-7732e81ba576.jpg",
-          "at": "2026-11-28T15:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-bf4f1f62fe69.jpg",
-          "at": "2026-11-28T17:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-8881eec446aa.jpg",
-          "at": "2026-11-28T19:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-2fd59e02cc65.jpg",
           "at": "2026-11-28T21:00:00+03:00"
         },
@@ -561,44 +549,38 @@
         {
           "asset": "nezihsport-b072f45954c4.jpg",
           "at": "2026-12-19T13:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-514ee3c63610.jpg",
+          "at": "2026-12-19T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-a5a8fef4ab23.jpg",
+          "at": "2026-12-19T17:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-3e61cf787262.jpg",
+          "at": "2026-12-19T19:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-d679d75ce431.jpg",
-          "key": "2d55515fb812c11e",
-          "text": "Serdal Adalı'dan flaş Vlahovic sözleri! Sözleşme ve ayrılık iddialarına canlı yayında yanıt verdi\n\nBeşiktaş Başkanı Serdal Adalı, Dusan Vlahovic hakkında çıkan ayrılık söylentilerine yanıt verdi ve \"Ayrılık maddelerinden medet…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
+          "asset": "nezihsport-ef1b0bbfc1be.jpg",
+          "key": "d1a9e12611234ffc",
+          "text": "Galatasaray - Alanyaspor (Canlı anlatım)\n\nTrendyol Süper Lig'in 16. haftasında Galatasaray, Alanyaspor'u konuk ediyor. Maça dair detayları ntvspor.net'te bulabilirsiniz.\n\nKaynak: NTV\n\n#Galatasaray #SüperLig\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-9351ac2a1e52.jpg",
-          "key": "3a65d9cae38376e7",
-          "text": "Arda Turan'a şok, Ukrayna'da men edildi! Karar resmi sitede gerekçesiyle yayımlandı\n\nShakhtar Donetsk Teknik Direktörü Arda Turan, Kryvbas'a karşı oynanan maçta kırmızı kart görmüştü. Ukrayna Futbol Federasyonu, Turan'ın cezasını…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
+          "asset": "nezihsport-6a204ae42050.jpg",
+          "key": "0443f3887566572d",
+          "text": "Kocaelispor maçı öncesi Trabzonspor'da Mohamed Salah sevinci\n\nTedavi için İngiltere'ye giden Mohamed Salah'tan Trabzonspor'a müjdeli haber geldi. Mısırlı yıldız oyuncu, Kocaelispor maçı öncesinde Trabzon'a geldi.\n\nKaynak: NTV\n\n#Trabzonspor\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-6f0ed58826c1.jpg",
-          "key": "0ee2be1a692736f8",
-          "text": "Rıdvan Dilmen, Fenerbahçe ile ilgili yayında aldığı bilgiye sadece \"Facia\" diyebildi\n\nFenerbahçe, deplasmanda Kasımpaşa ile golsüz berabere kaldı. Mücadeleyi değerlendiren Rıdvan Dilmen, sarı-lacivertlilerin geçen sezonuyla bu sezonu…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+          "asset": "nezihsport-4253ad7dee22.jpg",
+          "key": "63cb7fd959d26fc8",
+          "text": "Italiano görüştü ve ikna etti, koşa koşa geliyor! Beşiktaş transferde ilk bombayı patlattı\n\nBeşiktaş ara transferin ilk imzasına çok yakın. Siyah-beyazlıların Napoli'nin tecrübeli stoperi Amir Rrahmani ile anlaşmaya vardığı…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-514ee3c63610.jpg",
-          "due_at": "2026-12-19T15:00:00+03:00",
-          "key": "ba52273787d91fb2",
-          "post_id": "6b256f82582f23ac1bf76f7b"
-        },
-        {
-          "asset": "nezihsport-a5a8fef4ab23.jpg",
-          "due_at": "2026-12-19T17:00:00+03:00",
-          "key": "8b6f5ef1e47452d0",
-          "post_id": "6b25a770bbeddcdd504e381c"
-        },
-        {
-          "asset": "nezihsport-3e61cf787262.jpg",
-          "due_at": "2026-12-19T19:00:00+03:00",
-          "key": "054a9582350f8285",
-          "post_id": "6b25a77154df89886e649d18"
-        },
         {
           "asset": "nezihsport-df0a208c5e03.jpg",
           "due_at": "2026-12-19T21:00:00+03:00",
@@ -616,6 +598,24 @@
           "due_at": "2026-12-20T09:00:00+03:00",
           "key": "e35fa3bbc4434731",
           "post_id": "6b260030b69b913abb9d546c"
+        },
+        {
+          "asset": "nezihsport-d679d75ce431.jpg",
+          "due_at": "2026-12-20T11:00:00+03:00",
+          "key": "2d55515fb812c11e",
+          "post_id": "6b26b19bcdca2b4c2a2403b3"
+        },
+        {
+          "asset": "nezihsport-9351ac2a1e52.jpg",
+          "due_at": "2026-12-20T13:00:00+03:00",
+          "key": "3a65d9cae38376e7",
+          "post_id": "6b26b19ccdca2b4c2a2403b4"
+        },
+        {
+          "asset": "nezihsport-6f0ed58826c1.jpg",
+          "due_at": "2026-12-20T15:00:00+03:00",
+          "key": "0ee2be1a692736f8",
+          "post_id": "6b26b19c425e7504c445685b"
         }
       ],
       "seen": [
@@ -1447,7 +1447,10 @@
         "5a54b880a403329d",
         "7b47dc70dc355134",
         "263f2aee2478d3e9",
-        "e1bfd753eba3305b"
+        "e1bfd753eba3305b",
+        "ba52273787d91fb2",
+        "8b6f5ef1e47452d0",
+        "054a9582350f8285"
       ]
     }
   }
