@@ -3,18 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-dba1fb531dc9.jpg",
-          "at": "2026-11-29T09:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-adc9721fe0b7.jpg",
-          "at": "2026-11-29T11:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-20343d05ad0a.jpg",
-          "at": "2026-11-29T13:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-09094c852c81.jpg",
           "at": "2026-11-29T15:00:00+03:00"
         },
@@ -561,28 +549,38 @@
         {
           "asset": "nezihsport-5a134dfbe24f.jpg",
           "at": "2026-12-19T23:00:00+03:00"
-        }
-      ],
-      "rendered": [],
-      "scheduled": [
+        },
         {
           "asset": "nezihsport-194ac5d8a3e3.jpg",
-          "due_at": "2026-12-20T09:00:00+03:00",
-          "key": "e35fa3bbc4434731",
-          "post_id": "6b260030b69b913abb9d546c"
+          "at": "2026-12-20T09:00:00+03:00"
         },
         {
           "asset": "nezihsport-d679d75ce431.jpg",
-          "due_at": "2026-12-20T11:00:00+03:00",
-          "key": "2d55515fb812c11e",
-          "post_id": "6b26b19bcdca2b4c2a2403b3"
+          "at": "2026-12-20T11:00:00+03:00"
         },
         {
           "asset": "nezihsport-9351ac2a1e52.jpg",
-          "due_at": "2026-12-20T13:00:00+03:00",
-          "key": "3a65d9cae38376e7",
-          "post_id": "6b26b19ccdca2b4c2a2403b4"
+          "at": "2026-12-20T13:00:00+03:00"
+        }
+      ],
+      "rendered": [
+        {
+          "asset": "nezihsport-79d3cdb821a1.jpg",
+          "key": "65c1a3843f7c35f7",
+          "text": "Fenerbahçe'de daha ikinci maçında kupa kazanmıştı! Takımdan temelli ayrılabilir\n\nFenerbahçe formasıyla çıktığı ikinci maçta Süper Kupa zaferi yaşayan Anthony Musaba'ya Lyon'un talip olduğu öne sürüldü.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
         },
+        {
+          "asset": "nezihsport-8b3cf4a9d8ca.jpg",
+          "key": "8d347f99b23b0eb0",
+          "text": "Beşiktaş'ta büyük krize sebep olmuştu, Amedspor transfer ediyor! İşte kasadan çıkacak para\n\nSüper Lig'de sezonun flaş takımlarından Amedspor, Beşiktaş'ın eski futbolcusunu transfer etmeye hazırlanıyor. Söz konusu transfer için…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-d0efbada3bd5.jpg",
+          "key": "17123d8a15dc20e1",
+          "text": "Rıdvan Dilmen, Okan Buruk'la sorun yaşayan Galatasaraylıyı açıklayıp \"Zor gözüküyor\" dedi\n\nRıdvan Dilmen, Galatasaray'ın sahasında Alanyaspor ile 1-1 berabere kaldığı maçı yorumladı. Dilmen, sarı-kırmızılıların yıldızı için \"Okan…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+        }
+      ],
+      "scheduled": [
         {
           "asset": "nezihsport-6f0ed58826c1.jpg",
           "due_at": "2026-12-20T15:00:00+03:00",
@@ -1454,7 +1452,10 @@
         "8b6f5ef1e47452d0",
         "054a9582350f8285",
         "a42980094af5203b",
-        "14f5fb1fcd9af797"
+        "14f5fb1fcd9af797",
+        "e35fa3bbc4434731",
+        "2d55515fb812c11e",
+        "3a65d9cae38376e7"
       ]
     }
   }
