@@ -3,14 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-642bed5cfad3.jpg",
-          "at": "2026-11-29T21:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-b99676f06d1c.jpg",
-          "at": "2026-11-29T23:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-0f9a54b1c7c1.jpg",
           "at": "2026-11-30T09:00:00+03:00"
         },
@@ -561,38 +553,29 @@
         {
           "asset": "nezihsport-6a204ae42050.jpg",
           "at": "2026-12-20T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-4253ad7dee22.jpg",
+          "at": "2026-12-20T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-2cd0677a1842.jpg",
+          "at": "2026-12-20T23:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-1c1dbd24f45d.jpg",
-          "key": "bfdc4de32d737f10",
-          "text": "Beşiktaş - Çaykur Rizespor (Canlı anlatım)\n\nBeşiktaş, Trendyol Süper Lig'in 16. haftasında sahasında Çaykur Rizespor ile mücadele ediyor.\n\nKaynak: NTV\n\n#Beşiktaş #SüperLig\n\n-Nezih Spor"
+          "asset": "nezihsport-48538c592b9e.jpg",
+          "key": "2c0856d8d71232e7",
+          "text": "Arda Turan'ın yerine ülkede ses getiren teknik direktör! Herkes onu çok yakından tanıyor\n\nShakhtar Donetsk Teknik Direktörü Arda Turan'ın yerine, Ukrayna basınında ses getiren bir hoca tavsiyesi geldi. Arda Turan için alternatif önerisi…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-d0c9f573dc13.jpg",
-          "key": "be75901531e4eb4b",
-          "text": "Richarlison, Trabzonspor formasını sırtına geçirmek için Türkiye'ye geliyor\n\nSON DAKİKA HABERİ: Trabzonspor, Richarlison ile prensipte anlaştı. Tottenham ile pazarlıkların tamamlanması halinde Brezilyalı forvet, hafta içerisinde…\n\nKaynak: NTV\n\n#Trabzonspor\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-5e33617caca8.jpg",
-          "key": "b7fc4f3e9edbe996",
-          "text": "Ligdeki ilk puanın sevinci kursağında kaldı! Volkan Demirel'i şoke eden karar\n\nGaziantep FK'nın başına geçtikten sonra ilk puanını bu akşam Samsunspor deplasmanında alan Volkan Demirel'de şoke eden bir gelişme yaşandı.\n\nKaynak: NTV\n\n#Samsunspor\n\n-Nezih Spor"
+          "asset": "nezihsport-1a4bdb9d1672.jpg",
+          "key": "5841e71c0c4be1c1",
+          "text": "Italiano ocak ayında ilk yapacakları transferi basın toplantısında duyurdu\n\nBeşiktaş, ezeli rakiplerinin puan kaybettiği haftada taraftarı önünde 3 puan hedefiyle Rizespor'u konuk etti. Vincenzo Italiano 3-0 kazandıkları maçın…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-4253ad7dee22.jpg",
-          "due_at": "2026-12-20T21:00:00+03:00",
-          "key": "63cb7fd959d26fc8",
-          "post_id": "6b26eecd425e7504c45c367d"
-        },
-        {
-          "asset": "nezihsport-2cd0677a1842.jpg",
-          "due_at": "2026-12-20T23:00:00+03:00",
-          "key": "fb09708e6dd3d05b",
-          "post_id": "6b2716a48853afb10bf453bc"
-        },
         {
           "asset": "nezihsport-c27cf9957ce6.jpg",
           "due_at": "2026-12-21T09:00:00+03:00",
@@ -616,6 +599,24 @@
           "due_at": "2026-12-21T15:00:00+03:00",
           "key": "17123d8a15dc20e1",
           "post_id": "6b28077e78d95f3ab200688b"
+        },
+        {
+          "asset": "nezihsport-1c1dbd24f45d.jpg",
+          "due_at": "2026-12-21T17:00:00+03:00",
+          "key": "bfdc4de32d737f10",
+          "post_id": "6b28435ee5e3a1422b2894e8"
+        },
+        {
+          "asset": "nezihsport-d0c9f573dc13.jpg",
+          "due_at": "2026-12-21T19:00:00+03:00",
+          "key": "be75901531e4eb4b",
+          "post_id": "6b28435e0a2e7b2b4298bd3e"
+        },
+        {
+          "asset": "nezihsport-5e33617caca8.jpg",
+          "due_at": "2026-12-21T21:00:00+03:00",
+          "key": "b7fc4f3e9edbe996",
+          "post_id": "6b28435f1ade8fa540c32a75"
         }
       ],
       "seen": [
@@ -1458,7 +1459,9 @@
         "3a65d9cae38376e7",
         "0ee2be1a692736f8",
         "d1a9e12611234ffc",
-        "0443f3887566572d"
+        "0443f3887566572d",
+        "63cb7fd959d26fc8",
+        "fb09708e6dd3d05b"
       ]
     }
   }
