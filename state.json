@@ -3,18 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-09094c852c81.jpg",
-          "at": "2026-11-29T15:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-63a7c97a205d.jpg",
-          "at": "2026-11-29T17:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-61220c8a3b98.jpg",
-          "at": "2026-11-29T19:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-642bed5cfad3.jpg",
           "at": "2026-11-29T21:00:00+03:00"
         },
@@ -561,44 +549,38 @@
         {
           "asset": "nezihsport-9351ac2a1e52.jpg",
           "at": "2026-12-20T13:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-6f0ed58826c1.jpg",
+          "at": "2026-12-20T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-ef1b0bbfc1be.jpg",
+          "at": "2026-12-20T17:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-6a204ae42050.jpg",
+          "at": "2026-12-20T19:00:00+03:00"
         }
       ],
       "rendered": [
         {
-          "asset": "nezihsport-79d3cdb821a1.jpg",
-          "key": "65c1a3843f7c35f7",
-          "text": "Fenerbahçe'de daha ikinci maçında kupa kazanmıştı! Takımdan temelli ayrılabilir\n\nFenerbahçe formasıyla çıktığı ikinci maçta Süper Kupa zaferi yaşayan Anthony Musaba'ya Lyon'un talip olduğu öne sürüldü.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+          "asset": "nezihsport-1c1dbd24f45d.jpg",
+          "key": "bfdc4de32d737f10",
+          "text": "Beşiktaş - Çaykur Rizespor (Canlı anlatım)\n\nBeşiktaş, Trendyol Süper Lig'in 16. haftasında sahasında Çaykur Rizespor ile mücadele ediyor.\n\nKaynak: NTV\n\n#Beşiktaş #SüperLig\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-8b3cf4a9d8ca.jpg",
-          "key": "8d347f99b23b0eb0",
-          "text": "Beşiktaş'ta büyük krize sebep olmuştu, Amedspor transfer ediyor! İşte kasadan çıkacak para\n\nSüper Lig'de sezonun flaş takımlarından Amedspor, Beşiktaş'ın eski futbolcusunu transfer etmeye hazırlanıyor. Söz konusu transfer için…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
+          "asset": "nezihsport-d0c9f573dc13.jpg",
+          "key": "be75901531e4eb4b",
+          "text": "Richarlison, Trabzonspor formasını sırtına geçirmek için Türkiye'ye geliyor\n\nSON DAKİKA HABERİ: Trabzonspor, Richarlison ile prensipte anlaştı. Tottenham ile pazarlıkların tamamlanması halinde Brezilyalı forvet, hafta içerisinde…\n\nKaynak: NTV\n\n#Trabzonspor\n\n-Nezih Spor"
         },
         {
-          "asset": "nezihsport-d0efbada3bd5.jpg",
-          "key": "17123d8a15dc20e1",
-          "text": "Rıdvan Dilmen, Okan Buruk'la sorun yaşayan Galatasaraylıyı açıklayıp \"Zor gözüküyor\" dedi\n\nRıdvan Dilmen, Galatasaray'ın sahasında Alanyaspor ile 1-1 berabere kaldığı maçı yorumladı. Dilmen, sarı-kırmızılıların yıldızı için \"Okan…\n\nKaynak: NTV\n\n#Galatasaray\n\n-Nezih Spor"
+          "asset": "nezihsport-5e33617caca8.jpg",
+          "key": "b7fc4f3e9edbe996",
+          "text": "Ligdeki ilk puanın sevinci kursağında kaldı! Volkan Demirel'i şoke eden karar\n\nGaziantep FK'nın başına geçtikten sonra ilk puanını bu akşam Samsunspor deplasmanında alan Volkan Demirel'de şoke eden bir gelişme yaşandı.\n\nKaynak: NTV\n\n#Samsunspor\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-6f0ed58826c1.jpg",
-          "due_at": "2026-12-20T15:00:00+03:00",
-          "key": "0ee2be1a692736f8",
-          "post_id": "6b26b19c425e7504c445685b"
-        },
-        {
-          "asset": "nezihsport-ef1b0bbfc1be.jpg",
-          "due_at": "2026-12-20T17:00:00+03:00",
-          "key": "d1a9e12611234ffc",
-          "post_id": "6b26eecc425e7504c45c367c"
-        },
-        {
-          "asset": "nezihsport-6a204ae42050.jpg",
-          "due_at": "2026-12-20T19:00:00+03:00",
-          "key": "0443f3887566572d",
-          "post_id": "6b26eeccba690c34a1fb5ac1"
-        },
         {
           "asset": "nezihsport-4253ad7dee22.jpg",
           "due_at": "2026-12-20T21:00:00+03:00",
@@ -616,6 +598,24 @@
           "due_at": "2026-12-21T09:00:00+03:00",
           "key": "4873b3c344f573a2",
           "post_id": "6b2716a5ba690c34a10891fa"
+        },
+        {
+          "asset": "nezihsport-79d3cdb821a1.jpg",
+          "due_at": "2026-12-21T11:00:00+03:00",
+          "key": "65c1a3843f7c35f7",
+          "post_id": "6b28077dc7a6e541bd4cb99a"
+        },
+        {
+          "asset": "nezihsport-8b3cf4a9d8ca.jpg",
+          "due_at": "2026-12-21T13:00:00+03:00",
+          "key": "8d347f99b23b0eb0",
+          "post_id": "6b28077d0a2e7b2b42807576"
+        },
+        {
+          "asset": "nezihsport-d0efbada3bd5.jpg",
+          "due_at": "2026-12-21T15:00:00+03:00",
+          "key": "17123d8a15dc20e1",
+          "post_id": "6b28077e78d95f3ab200688b"
         }
       ],
       "seen": [
@@ -1455,7 +1455,10 @@
         "14f5fb1fcd9af797",
         "e35fa3bbc4434731",
         "2d55515fb812c11e",
-        "3a65d9cae38376e7"
+        "3a65d9cae38376e7",
+        "0ee2be1a692736f8",
+        "d1a9e12611234ffc",
+        "0443f3887566572d"
       ]
     }
   }
