@@ -563,18 +563,7 @@
           "at": "2026-12-20T23:00:00+03:00"
         }
       ],
-      "rendered": [
-        {
-          "asset": "nezihsport-48538c592b9e.jpg",
-          "key": "2c0856d8d71232e7",
-          "text": "Arda Turan'ın yerine ülkede ses getiren teknik direktör! Herkes onu çok yakından tanıyor\n\nShakhtar Donetsk Teknik Direktörü Arda Turan'ın yerine, Ukrayna basınında ses getiren bir hoca tavsiyesi geldi. Arda Turan için alternatif önerisi…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
-        },
-        {
-          "asset": "nezihsport-1a4bdb9d1672.jpg",
-          "key": "5841e71c0c4be1c1",
-          "text": "Italiano ocak ayında ilk yapacakları transferi basın toplantısında duyurdu\n\nBeşiktaş, ezeli rakiplerinin puan kaybettiği haftada taraftarı önünde 3 puan hedefiyle Rizespor'u konuk etti. Vincenzo Italiano 3-0 kazandıkları maçın…\n\nKaynak: NTV\n\n#Beşiktaş #Transfer\n\n-Nezih Spor"
-        }
-      ],
+      "rendered": [],
       "scheduled": [
         {
           "asset": "nezihsport-c27cf9957ce6.jpg",
@@ -617,6 +606,18 @@
           "due_at": "2026-12-21T21:00:00+03:00",
           "key": "b7fc4f3e9edbe996",
           "post_id": "6b28435f1ade8fa540c32a75"
+        },
+        {
+          "asset": "nezihsport-48538c592b9e.jpg",
+          "due_at": "2026-12-21T23:00:00+03:00",
+          "key": "2c0856d8d71232e7",
+          "post_id": "6b28a48f544619e1605b7c6a"
+        },
+        {
+          "asset": "nezihsport-1a4bdb9d1672.jpg",
+          "due_at": "2026-12-22T09:00:00+03:00",
+          "key": "5841e71c0c4be1c1",
+          "post_id": "6b28a48ff2c012c1b7a0e3b3"
         }
       ],
       "seen": [
