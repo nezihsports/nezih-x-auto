@@ -3,10 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-7853ce3e6b9c.jpg",
-          "at": "2026-12-01T17:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-3286969aa1dd.jpg",
           "at": "2026-12-02T09:00:00+03:00"
         },
@@ -561,6 +557,22 @@
         {
           "asset": "nezihsport-63ae4f29bc1e.jpg",
           "at": "2026-12-22T15:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-61a031d8b688.jpg",
+          "at": "2026-12-22T17:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-f2bac9137192.jpg",
+          "at": "2026-12-22T19:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-32a4edf0eb23.jpg",
+          "at": "2026-12-22T21:00:00+03:00"
+        },
+        {
+          "asset": "nezihsport-43077fe04543.jpg",
+          "at": "2026-12-22T23:00:00+03:00"
         }
       ],
       "rendered": [
@@ -583,33 +595,29 @@
           "asset": "nezihsport-40242207b996.jpg",
           "key": "d6b3c5b437bc6904",
           "text": "Fenerbahçe'de Erzincanspor maçına saatler kala 8 futbolcu için flaş karar! Hiçbiri oynayamayacak\n\nFenerbahçe'de Erzincanspor'la oynanacak Türkiye Kupası maçında birçok yabancı futbolcu forma giymeyecek. Sarı-lacivertlilerde izin…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-4953599e8012.jpg",
+          "key": "29dfaa6612fe11fe",
+          "text": "Fenerbahçe, Erzincanspor'u 6 golle geçti: Dorgeles Nene'nin gecesi\n\nZiraat Türkiye Kupası'nın 5. eleme turunda Fenerbahçe, konuk ettiği Erzincanspor'u 6-1 mağlup etti ve son 16 turuna yükseldi.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-0bdc5aa6d1b6.jpg",
+          "key": "e21870c80b73ab82",
+          "text": "Ümit Özat şampiyonluk formülünü Emre Belözoğlu'na söyledi! Maç içinde bunu istemiş\n\nErzincanspor Teknik Direktörü Ümit Özat, Fenerbahçe maçının ardından Emre Belözoğlu ile saha içindeki diyaloğunu anlattı.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-a2adaa28d415.jpg",
+          "key": "d26b6690c97f31b4",
+          "text": "Fenerbahçe'de gözler yarınki zirvede: Emre Belözoğlu maçın ardından duyurdu\n\nFenerbahçe Teknik Direktörü Emre Belözoğlu, Erzincanspor maçının ardından transferle ilgili gelen soruya \"Yarın toplantı yapacağız\" yanıtını verdi.\n\nKaynak: NTV\n\n#Fenerbahçe #Transfer\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-475e8d4d9ddf.jpg",
+          "key": "af533e020868d457",
+          "text": "Marco Asensio'nun kaderi o görüşmeye bağlı! Emre Belözoğlu açık açık söyledi\n\nFenerbahçe Teknik Direktörü Emre Belözoğlu, sakatlığı bulunan Marco Asensio hakkında \"Bir karar vermemiz gerekiyor\" dedi.\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
         }
       ],
       "scheduled": [
-        {
-          "asset": "nezihsport-61a031d8b688.jpg",
-          "due_at": "2026-12-22T17:00:00+03:00",
-          "key": "b341faac14dca080",
-          "post_id": "6b29a6bede49ca2bc5fd0b80"
-        },
-        {
-          "asset": "nezihsport-f2bac9137192.jpg",
-          "due_at": "2026-12-22T19:00:00+03:00",
-          "key": "b30eec4ea5635a22",
-          "post_id": "6b29a6be715798936f811422"
-        },
-        {
-          "asset": "nezihsport-32a4edf0eb23.jpg",
-          "due_at": "2026-12-22T21:00:00+03:00",
-          "key": "658bb0157e855b5f",
-          "post_id": "6b2a0cc763db521ce1265be4"
-        },
-        {
-          "asset": "nezihsport-43077fe04543.jpg",
-          "due_at": "2026-12-22T23:00:00+03:00",
-          "key": "c265dfe0d6bd60bf",
-          "post_id": "6b2a0cc863db521ce1265be7"
-        },
         {
           "asset": "nezihsport-f8153bcd309d.jpg",
           "due_at": "2026-12-23T09:00:00+03:00",
@@ -1471,7 +1479,11 @@
         "5841e71c0c4be1c1",
         "d04b1b94c81dbbfc",
         "390e4a078f919853",
-        "6774e0e02de1adb6"
+        "6774e0e02de1adb6",
+        "b341faac14dca080",
+        "b30eec4ea5635a22",
+        "658bb0157e855b5f",
+        "c265dfe0d6bd60bf"
       ]
     }
   }
