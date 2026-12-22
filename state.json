@@ -3,22 +3,6 @@
     "nezihsport": {
       "published": [
         {
-          "asset": "nezihsport-709d97b8fa31.jpg",
-          "at": "2026-12-01T09:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-f2a4053f07b5.jpg",
-          "at": "2026-12-01T11:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-e620b934361c.jpg",
-          "at": "2026-12-01T13:00:00+03:00"
-        },
-        {
-          "asset": "nezihsport-595a12eca9e1.jpg",
-          "at": "2026-12-01T15:00:00+03:00"
-        },
-        {
           "asset": "nezihsport-7853ce3e6b9c.jpg",
           "at": "2026-12-01T17:00:00+03:00"
         },
@@ -561,34 +545,47 @@
         {
           "asset": "nezihsport-48538c592b9e.jpg",
           "at": "2026-12-21T23:00:00+03:00"
-        }
-      ],
-      "rendered": [],
-      "scheduled": [
+        },
         {
           "asset": "nezihsport-1a4bdb9d1672.jpg",
-          "due_at": "2026-12-22T09:00:00+03:00",
-          "key": "5841e71c0c4be1c1",
-          "post_id": "6b28a48ff2c012c1b7a0e3b3"
+          "at": "2026-12-22T09:00:00+03:00"
         },
         {
           "asset": "nezihsport-7b533f28c2a5.jpg",
-          "due_at": "2026-12-22T11:00:00+03:00",
-          "key": "d04b1b94c81dbbfc",
-          "post_id": "6b29a6bcea0c81de375c8aed"
+          "at": "2026-12-22T11:00:00+03:00"
         },
         {
           "asset": "nezihsport-72f64aa61913.jpg",
-          "due_at": "2026-12-22T13:00:00+03:00",
-          "key": "390e4a078f919853",
-          "post_id": "6b29a6bdbbee64b45652a68b"
+          "at": "2026-12-22T13:00:00+03:00"
         },
         {
           "asset": "nezihsport-63ae4f29bc1e.jpg",
-          "due_at": "2026-12-22T15:00:00+03:00",
-          "key": "6774e0e02de1adb6",
-          "post_id": "6b29a6bdbbee64b45652a6ab"
+          "at": "2026-12-22T15:00:00+03:00"
+        }
+      ],
+      "rendered": [
+        {
+          "asset": "nezihsport-31b317384f94.jpg",
+          "key": "73eae1c8faa95003",
+          "text": "İbrahim Hacıosmanoğlu aldığı kararı canlı yayında duyurdu! TFF seçime gidecek mi?\n\nSON DAKİKA HABERİ: TFF Başkanı İbrahim Hacıosmanoğlu gündeme dair açıklamalarda bulundu. Hacıosmanoğlu, olağanüstü seçim kararı almadıklarını ve seçimin…\n\nKaynak: NTV\n\n#SüperLig\n\n-Nezih Spor"
         },
+        {
+          "asset": "nezihsport-09b73b099795.jpg",
+          "key": "3b2e847f570e2569",
+          "text": "Bildiğiniz tüm takasları unutun: \"Archie Brown + 15 milyon euroya anlaşırız\" | Sporun manşetleri\n\nGünün spor manşetlerinde en yeni gelişmeler ve transfer haberleri sizlerle. 22 Aralık 2026 tarihli gazetelerin spor sayfalarına 1 dakikada…\n\nKaynak: NTV\n\n#Transfer\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-19f23c62d59d.jpg",
+          "key": "ced810183ed62915",
+          "text": "Vlahovic'in niyetini öğrenen Premier Lig kulüpleri neye uğradığını şaşırdı! Beşiktaşlılar mest oldu\n\nBeşiktaş'ın yıldızı Dusan Vlahovic için Premier Lig'den 2 takımın hamle yapmaya hazırlandığı belirtildi. Sırp yıldız ise tavrıyla…\n\nKaynak: NTV\n\n#Beşiktaş\n\n-Nezih Spor"
+        },
+        {
+          "asset": "nezihsport-40242207b996.jpg",
+          "key": "d6b3c5b437bc6904",
+          "text": "Fenerbahçe'de Erzincanspor maçına saatler kala 8 futbolcu için flaş karar! Hiçbiri oynayamayacak\n\nFenerbahçe'de Erzincanspor'la oynanacak Türkiye Kupası maçında birçok yabancı futbolcu forma giymeyecek. Sarı-lacivertlilerde izin…\n\nKaynak: NTV\n\n#Fenerbahçe\n\n-Nezih Spor"
+        }
+      ],
+      "scheduled": [
         {
           "asset": "nezihsport-61a031d8b688.jpg",
           "due_at": "2026-12-22T17:00:00+03:00",
@@ -1470,7 +1467,11 @@
         "bfdc4de32d737f10",
         "be75901531e4eb4b",
         "b7fc4f3e9edbe996",
-        "2c0856d8d71232e7"
+        "2c0856d8d71232e7",
+        "5841e71c0c4be1c1",
+        "d04b1b94c81dbbfc",
+        "390e4a078f919853",
+        "6774e0e02de1adb6"
       ]
     }
   }
